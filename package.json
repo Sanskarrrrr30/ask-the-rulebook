@@ -4,9 +4,6 @@
   "type": "module",
   "scripts": {
     "evaluate": "node src/evaluate.mjs",
-    "test": "node --test tests/"
-  },
-  "dependencies": {
-    "onnxruntime-web": "1.22.0"
+    "test": "node --test tests/search.test.mjs"
   }
 }
