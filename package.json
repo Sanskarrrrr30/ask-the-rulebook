@@ -3,7 +3,6 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "vectors": "node src/build_vectors.mjs",
     "evaluate": "node src/evaluate.mjs",
     "test": "node --test tests/"
   },

@@ -1,27 +1,24 @@
 // Scores the live search.
-//   npm run evaluate              the 73 official questions (writes docs/score.json)
-//   npm run evaluate -- tuning    the 114 questions used to choose settings
-import { readFileSync, writeFileSync } from "node:fs";
-import { createRulebook, dot, keywordIndex, rank, THRESHOLD } from "../docs/search.js";
-import { json, loadEmbedder, loadVectors } from "./load.mjs";
+//   npm run evaluate              the 85 final questions (writes docs/score.json)
+//   npm run evaluate -- tuning    the 187 questions used to choose settings
+import { writeFileSync } from "node:fs";
+import { keywordIndex, rank, THRESHOLD } from "../docs/search.js";
+import { json, loadRulebook } from "./load.mjs";
 
 const tuning = process.argv[2] === "tuning";
-const questions = (tuning ? ["tuning", "first-test"] : ["official"]).flatMap((name) =>
-  JSON.parse(readFileSync(new URL(`../questions/${name}.json`, import.meta.url))));
+const sets = tuning ? ["tuning", "first-test", "official"] : ["final"];
+const questions = sets.flatMap((name) => json(`questions/${name}.json`));
 
-const embed = await loadEmbedder();
-const vectors = loadVectors();
-const book = createRulebook({ regulations: json("rules.json"), topics: json("topics.json"), vectors, embed });
+const book = await loadRulebook();
 const { passages } = book;
-const byKeyword = keywordIndex(passages);
+const legalWords = keywordIndex(passages);
+const plainWords = keywordIndex(passages.map((p) => ({ text: `${p.text} ${p.plain || ""}` })));
 const top = (scores) => rank(scores).slice(0, 3).map((i) => passages[i].id);
 
 const rows = [];
 for (const q of questions) {
-  const asked = await embed("Represent this sentence for searching relevant passages: " + q.q);
-  const legalOnly = passages.map((_, i) => dot(asked, vectors.subarray(2 * i * 384, (2 * i + 1) * 384)));
   const { best, found, note } = await book.ask(q.q);
-  rows.push({ ...q, keyword: top(byKeyword(q.q)), legalOnly: top(legalOnly),
+  rows.push({ ...q, legal: top(legalWords(q.q)), plain: top(plainWords(q.q)),
     live: best.slice(0, 3).map((b) => b.id), score: best[0].score, found, note });
 }
 
@@ -31,8 +28,8 @@ const line = (name, method) => ({ name, first: within(method, 1), firstThree: wi
 const results = {
   answerable: yes.length,
   unanswerable: no.length,
-  methods: [line("Keyword search", "keyword"), line("Search by meaning, legal text only", "legalOnly"),
-    line("Legal text + plain words + keywords (live)", "live")],
+  methods: [line("Keyword search, legal text", "legal"), line("Keyword search, legal text + plain words", "plain"),
+    line("Same, then checked by the model (live)", "live")],
   answered: yes.filter((r) => r.found).length,
   refused: no.filter((r) => !r.found).length,
   refusedByScoreAlone: no.filter((r) => r.score < THRESHOLD).length,
@@ -51,8 +48,8 @@ for (const r of rows) {
 
 if (tuning) {
   console.log("\nCut-off  wrongly refused  wrongly answered");
-  for (let t = 0.64; t < 0.785; t += 0.01) {
-    console.log(`${t.toFixed(2)}     ${String(yes.filter((r) => r.note || r.score < t).length).padEnd(16)} ` +
+  for (let t = -4; t < 1; t += 0.4) {
+    console.log(`${t.toFixed(1).padStart(4)}     ${String(yes.filter((r) => r.note || r.score < t).length).padEnd(16)} ` +
       no.filter((r) => !r.note && r.score >= t).length);
   }
 } else {

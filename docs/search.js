@@ -63,34 +63,25 @@ export function rank(scores) {
   return scores.map((_, i) => i).sort((a, b) => scores[b] - scores[a]);
 }
 
-export const dot = (a, b) => a.reduce((sum, x, i) => sum + x * b[i], 0);
+// Keyword search picks this many rules; the checker then reads each one against the question.
+const CANDIDATES = 10;
 
-// BGE models expect this in front of a question, but not in front of the passages.
-const QUESTION_PREFIX = "Represent this sentence for searching relevant passages: ";
+// Below this score the page says the rulebook has no answer. Chosen on the questions in
+// tuning.json, first-test.json and official.json, never on final.json.
+export const THRESHOLD = -1.4;
 
-// How much a keyword match adds to the meaning score, and the score below which the
-// page says the rulebook has no answer. Both were chosen on questions/tuning.json and
-// questions/first-test.json, never on questions/official.json.
-const KEYWORD_WEIGHT = 0.01;
-export const THRESHOLD = 0.74;
-
-/** Everything needed to answer a question.
- *  `vectors` holds two rows per passage: one for the legal text, one for our plain words. */
-export function createRulebook({ regulations, topics, vectors, embed }) {
+/** Everything needed to answer a question. `check` comes from checker.js. */
+export function createRulebook({ regulations, topics, check }) {
   const passages = toPassages(regulations);
   const outside = topics.map((t) => ({ test: new RegExp(t.pattern, "i"), say: t.say }));
   const byKeyword = keywordIndex(passages.map((p) => ({ text: `${p.text} ${p.plain || ""}` })));
-  const size = vectors.length / passages.length / 2;
-  const row = (n) => vectors.subarray(n * size, (n + 1) * size);
 
   return {
     passages,
     async ask(question) {
-      const vector = await embed(QUESTION_PREFIX + question);
-      const keyword = byKeyword(question);
-      const scores = passages.map((_, i) =>
-        Math.max(dot(vector, row(2 * i)), dot(vector, row(2 * i + 1))) + KEYWORD_WEIGHT * keyword[i]);
-      const best = rank(scores).slice(0, 10).map((i) => ({ ...passages[i], score: scores[i] }));
+      const candidates = rank(byKeyword(question)).slice(0, CANDIDATES).map((i) => passages[i]);
+      const scores = await check(question, candidates.map((p) => p.plain || p.text));
+      const best = rank(scores).map((i) => ({ ...candidates[i], score: scores[i] }));
       const topic = outside.find((t) => t.test.test(question));
       return { best, found: !topic && best[0].score >= THRESHOLD, note: topic?.say };
     },
