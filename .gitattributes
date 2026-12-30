@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.onnx binary
+*.wasm binary
+*.bin binary
+*.pdf binary
+*.woff2 binary
+docs/vendor/* linguist-vendored -text

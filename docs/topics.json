@@ -1,0 +1,14 @@
+[
+  {
+    "pattern": "\\b(what|how much|how many|amount).*\\b(fine|challan|penalty|punishment)\\b|\\b(fined|fine for|penalty for)\\b|\\bpay.*challan\\b",
+    "say": "The driving rules say what you must do. They don't set fines or penalties; those are in the Motor Vehicles Act, 1988."
+  },
+  {
+    "pattern": "\\b(renew|apply|get|need)\\b.*\\b(licen[cs]e|permit)\\b|\\blicen[cs]e (needed|required)\\b|\\b(age|how old)\\b.*\\b(drive|ride)\\b",
+    "say": "Getting or renewing a licence isn't covered here. That is in the Motor Vehicles Act, 1988 and the Central Motor Vehicles Rules, 1989."
+  },
+  {
+    "pattern": "\\b(transfer|convert|register)\\b.*\\b(car|bike|vehicle|registration|cng)\\b|\\binsurance\\b.*\\b(cost|price)\\b",
+    "say": "Registering, changing or insuring a vehicle isn't covered here. That is in the Motor Vehicles Act, 1988 and the Central Motor Vehicles Rules, 1989."
+  }
+]
