@@ -1,0 +1,19 @@
+[
+  {
+    "notification": "G.S.R. 586(E)", "date": "2020-09-25", "in_force": "2020-10-01",
+    "changes": [
+      {"clause": "37(1)", "find": "communication device.", "replace": "communication device: Provided that such use is solely for route navigation by fixing the device on the dashboard of the vehicle in such a manner that shall not disturb the concentration of the driver while driving."},
+      {"clause": "38(1)", "find": "documents in original", "replace": "documents in physical or electronic form"},
+      {"clause": "38(3)", "find": "always carry with him", "replace": "always carry with him in physical or electronic form"},
+      {"clause": "38(5)", "insert_after": "38(4)", "text": "After inspection of the documents in electronic form, referred to above, by any police officer in uniform or any other officer authorised by the State Government in this behalf, if the documents are found to be valid and in force, then physical forms of such documents shall not be demanded for inspection, including in cases where there is an offence made out necessitating seizure of any such documents."}
+    ]
+  },
+  {
+    "notification": "G.S.R. 38(E)", "date": "2024-01-15", "in_force": "2024-01-15",
+    "changes": [
+      {"clause": "8(1)(g)", "find": "rear view mirror", "replace": "rear view mirror or devices for indirect vision"},
+      {"clause": "8(3)(b)", "find": "rear view mirror", "replace": "rear view mirror or devices for indirect vision"},
+      {"clause": "15(4)", "find": "rear view mirror", "replace": "rear view mirror or devices for indirect vision"}
+    ]
+  }
+]
