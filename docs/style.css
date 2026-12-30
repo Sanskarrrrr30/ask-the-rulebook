@@ -3,7 +3,6 @@
 
 :root {
   --sign: #0a5c3d;        /* highway signboard */
-  --sign-deep: #07472f;
   --stone: #f6c00e;       /* national highway kilometre stone */
   --ink: #1c2321;
   --soft: #55605c;
@@ -43,9 +42,10 @@ label { display: block; font-weight: 700; margin-bottom: 0.4rem; }
 .box input::placeholder { color: #66716d; }
 .box button { padding: 0.85rem 1.7rem 0.7rem; font-weight: 800; font-size: 1.2rem; border: 0; border-radius: 0.5rem; background: var(--stone); color: var(--ink); }
 .box button:hover { background: #ffd23f; }
-.examples { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
-.examples button { min-height: 2.75rem; text-align: left; background: var(--sign-deep); color: #fff; border: 0; border-radius: 0.5rem; padding: 0.55rem 0.9rem 0.4rem; font-size: 0.98rem; line-height: 1.3; }
-.examples button:hover { background: #053623; }
+.sign-face .try { margin-top: 1.3rem; font-size: 1rem; font-weight: 700; }
+.examples { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(21rem, 100%), 1fr)); column-gap: 2rem; }
+.examples button { min-height: 2.5rem; padding: 0.4rem 0; text-align: left; background: none; color: #fff; border: 0; line-height: 1.3; text-decoration: underline; text-decoration-color: #7fb39d; text-decoration-thickness: 1px; text-underline-offset: 0.28em; }
+.examples button:hover { color: var(--stone); text-decoration-color: currentColor; }
 
 main, footer { max-width: calc(var(--wide) + 3rem); margin: 0 auto; padding: 0 1.5rem; }
 h2 { font-weight: 800; font-size: 1.75rem; line-height: 1.2; letter-spacing: -0.01em; }
@@ -53,15 +53,21 @@ h2 { font-weight: 800; font-size: 1.75rem; line-height: 1.2; letter-spacing: -0.
 /* Answers */
 #answer { padding-top: 2.5rem; scroll-margin-top: 1rem; }
 #answer h2 + p { margin-top: 0.3rem; color: var(--soft); max-width: 44rem; }
-.found { margin-top: 1.4rem; display: grid; gap: 1rem; }
-.rule { display: grid; grid-template-columns: 5.2rem 1fr; gap: 1.5rem; background: var(--paper); border-radius: 0.75rem; padding: 1.5rem 1.6rem 1.4rem; }
+.found { margin-top: 1.4rem; }
+.rule { display: grid; grid-template-columns: 5.2rem 1fr; grid-template-rows: auto 1fr; column-gap: 1.5rem; padding: 1.5rem 1.6rem; }
+.rule .stone { grid-row: span 2; }
+.rule + .rule + .rule { border-top: 1px solid var(--line); }
+/* The best match stands out; the other two are quieter. */
+.rule:first-child { background: var(--paper); border-radius: 0.75rem; padding-block: 1.9rem 1.7rem; margin-bottom: 0.6rem; }
+.rule:first-child h3 { font-size: clamp(1.35rem, 3.4vw, 1.85rem); font-weight: 800; line-height: 1.2; letter-spacing: -0.01em; }
+.rule:first-child .law { font-size: 1.2rem; }
 .stone {
   align-self: start; height: 6.6rem; border-radius: 2.6rem 2.6rem 0.25rem 0.25rem; border: 2px solid var(--ink);
   background: linear-gradient(var(--stone) 41%, var(--ink) 41% 43%, #fff 43%); text-align: center; overflow: hidden;
 }
 .stone span { display: block; height: 2.7rem; padding-top: 1.25rem; font-size: 0.72rem; font-weight: 700; line-height: 1; }
 .stone b { display: block; padding-top: 0.75rem; font-size: 2.1rem; font-weight: 800; line-height: 1; }
-.rule h3 { font-weight: 700; font-size: 1.3rem; line-height: 1.35; max-width: 40rem; }
+.rule h3 { font-weight: 700; font-size: 1.15rem; line-height: 1.35; max-width: 40rem; }
 .where { color: var(--soft); font-size: 0.95rem; margin-bottom: 0.35rem; }
 .law { font: 400 1.09rem/1.5 Tinos, "Times New Roman", serif; margin-top: 0.8rem; max-width: 43rem; overflow-wrap: anywhere; }
 .law mark { background: #ffeaa3; color: inherit; padding: 0.08em 0.12em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
@@ -121,12 +127,13 @@ footer p + p { margin-top: 0.6rem; }
   .sign, main, footer { padding-left: 0.9rem; padding-right: 0.9rem; }
   .sign { padding-top: 0.9rem; }
   .box { flex-direction: column; }
-  .rule, .none { grid-template-columns: 3.4rem 1fr; gap: 1rem; padding: 1.2rem 1.1rem; }
+  .rule, .none { grid-template-columns: 3.4rem 1fr; column-gap: 1rem; padding: 1.2rem 1.1rem; }
+  .rule .stone { grid-row: auto; }
+  .rule .text { grid-column: 1 / -1; }
   .stone { height: 4.7rem; border-radius: 1.7rem 1.7rem 0.2rem 0.2rem; }
   .stone span { height: 1.93rem; padding-top: 0.9rem; font-size: 0.58rem; }
   .stone b { font-size: 1.45rem; padding-top: 0.55rem; }
   .none svg { width: 3.4rem; }
-  .rule h3 { font-size: 1.15rem; }
   .clauses { padding-left: 0.3rem; }
   .all li { grid-template-columns: 1fr; gap: 0; }
 }
