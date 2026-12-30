@@ -1,224 +1,741 @@
 {
- "answerable": 40,
- "unanswerable": 20,
- "results": [
+ "answerable": 46,
+ "unanswerable": 27,
+ "methods": [
   {
    "name": "Keyword search",
    "first": 19,
-   "firstThree": 25,
-   "answered": 40,
-   "refused": 0
+   "firstThree": 30
   },
   {
-   "name": "Meaning only",
+   "name": "Search by meaning, legal text only",
    "first": 26,
-   "firstThree": 31,
-   "answered": 28,
-   "refused": 18
+   "firstThree": 35
   },
   {
-   "name": "Meaning + glossary",
-   "first": 25,
-   "firstThree": 31,
-   "answered": 32,
-   "refused": 15
-  },
-  {
-   "name": "Meaning + glossary + topic list (live)",
-   "first": 25,
-   "firstThree": 31,
-   "answered": 32,
-   "refused": 15
+   "name": "Legal text + plain words + keywords (live)",
+   "first": 31,
+   "firstThree": 38
   }
  ],
+ "answered": 44,
+ "refused": 13,
+ "refusedByScoreAlone": 6,
  "questions": [
   {
-   "q": "What should I do with my lights before going into a tunnel?",
+   "bank": 5,
+   "q": "What should be done when a vehicle is involved in an accident causing injury to a person?",
    "expected": [
-    "20(1)"
+    "29(3)(b)",
+    "29(2)(iv)"
    ],
    "got": [
-    "20(1)",
-    "20(3)",
-    "20(2)"
+    "29(3)(a)",
+    "29(1)",
+    "29(2)(i)"
    ],
    "found": true
   },
   {
-   "q": "Am I allowed to text at the wheel?",
+   "bank": 7,
+   "q": "What should you not do on a road designated as one way?",
    "expected": [
-    "37(1)"
+    "18(3)",
+    "4(6)"
    ],
    "got": [
-    "14(5)(b)",
-    "14(5)(e)",
-    "14(5)(f)"
+    "18(3)",
+    "4(6)",
+    "18(2)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 9,
+   "q": "Through which side can you overtake a vehicle in front?",
+   "expected": [
+    "14(2)",
+    "14(2)(a)",
+    "14(2)(b)",
+    "14(2)(c)"
+   ],
+   "got": [
+    "14(2)(c)",
+    "14(2)(a)",
+    "14(2)(b)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 11,
+   "q": "What shall the driver do before crossing an unguarded railway level crossing?",
+   "expected": [
+    "19(4)",
+    "19(4)(a)",
+    "19(4)(b)"
+   ],
+   "got": [
+    "19(4)(b)",
+    "19(2)(ii)",
+    "19(2)(iii)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 13,
+   "q": "How can you distinguish a transport vehicle?",
+   "expected": [],
+   "got": [
+    "38(1)(b)",
+    "38(1)(f)",
+    "38(1)(e)"
    ],
    "found": false
   },
   {
-   "q": "Can I leave my car outside someone's gate?",
+   "bank": 15,
+   "q": "What is the validity of a learner's licence?",
+   "expected": [],
+   "got": [
+    "37(2)",
+    "40(b)(i)",
+    "40(b)(xv)"
+   ],
+   "found": false
+  },
+  {
+   "bank": 17,
+   "q": "On which side should pedestrians walk on a road without a footpath?",
+   "expected": [],
+   "got": [
+    "39(3)",
+    "16(5)",
+    "39(2)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 21,
+   "q": "On which side should vehicles from the opposite direction be allowed to pass?",
    "expected": [
-    "22(2)(i)"
+    "4(3)"
    ],
    "got": [
+    "4(3)",
+    "14(2)(c)",
+    "22(2)(l)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 25,
+   "q": "Which side of the road shall a motor vehicle be driven on?",
+   "expected": [
+    "4(3)",
+    "4(2)"
+   ],
+   "got": [
+    "4(2)",
+    "18(2)",
+    "4(6)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 27,
+   "q": "What must be lit when a vehicle is parked on the road side during night?",
+   "expected": [],
+   "got": [
+    "31(1)",
+    "31(3)(ii)",
+    "27(7)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 29,
+   "q": "When are fog lamps used?",
+   "expected": [
+    "31(5)"
+   ],
+   "got": [
+    "31(5)",
+    "31(1)",
+    "16(2)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 33,
+   "q": "What should the driver do when an ambulance is approaching?",
+   "expected": [
+    "27(5)",
+    "27(5)(a)",
+    "27(5)(b)",
+    "27(2)"
+   ],
+   "got": [
+    "29(2)(iv)",
+    "27(5)(a)",
+    "27(5)(b)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 35,
+   "q": "What does a red traffic light indicate?",
+   "expected": [
+    "12(1)(a)",
+    "12(1)(b)",
+    "12(1)(c)"
+   ],
+   "got": [
+    "12(1)(a)",
+    "12(1)(e)(iii)",
+    "12(1)(e)(ii)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 37,
+   "q": "Is parking a vehicle in front of the entrance to a hospital proper?",
+   "expected": [
+    "22(2)(f)"
+   ],
+   "got": [
+    "22(2)(f)",
     "22(2)(i)",
-    "22(2)(e)",
-    "22(2)(d)"
+    "22(2)(e)"
    ],
    "found": true
   },
   {
-   "q": "Do I have to give way to cyclists when turning left?",
+   "bank": 43,
+   "q": "Is overtaking permissible when approaching a bend?",
    "expected": [
-    "8(1)(e)"
+    "14(5)(d)"
    ],
    "got": [
-    "8(1)(e)",
-    "8(3)(c)",
-    "7(3)"
+    "14(5)(d)",
+    "4(4)",
+    "22(1)(ii)"
    ],
    "found": true
   },
   {
-   "q": "How long can the rope be when pulling a broken car?",
+   "bank": 45,
+   "q": "Is drunken driving allowed in private vehicles?",
    "expected": [
-    "30(3)"
+    "5(12)"
    ],
    "got": [
-    "30(2)",
-    "30(3)",
-    "30(4)"
+    "34",
+    "35(2)",
+    "40(b)(x)"
    ],
-   "found": true
+   "found": false
   },
   {
-   "q": "Can a scooter be towed?",
+   "bank": 47,
+   "q": "Where is the use of horn prohibited?",
    "expected": [
-    "30(1)"
+    "23(4)(a)"
    ],
    "got": [
-    "30(1)",
-    "30(4)",
-    "30(2)"
+    "23(1)",
+    "2(1)(p)",
+    "23(4)(c)"
    ],
    "found": true
   },
   {
-   "q": "Which papers does a private car driver need to carry?",
+   "bank": 54,
+   "q": "What precaution is needed when fuel is filled in a vehicle?",
+   "expected": [],
+   "got": [
+    "34",
+    "5(13)",
+    "38(2)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 56,
+   "q": "When shall mobile phones not be used?",
+   "expected": [
+    "37(1)",
+    "37(2)"
+   ],
+   "got": [
+    "37(1)",
+    "37(2)",
+    "22(1)(ix)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 58,
+   "q": "When is overtaking prohibited?",
+   "expected": [
+    "14(5)(a)",
+    "14(5)(b)",
+    "14(5)(c)",
+    "14(5)(d)",
+    "14(5)(e)",
+    "14(5)(f)",
+    "14(5)(g)",
+    "14(5)(h)",
+    "14(1)",
+    "14(3)",
+    "20(2)",
+    "19(2)(ii)"
+   ],
+   "got": [
+    "14(5)(b)",
+    "14(1)",
+    "14(5)(a)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 62,
+   "q": "Which records of a private vehicle must be carried?",
    "expected": [
     "38(3)",
     "38(3)(a)",
     "38(3)(b)"
    ],
    "got": [
-    "38(1)(c)",
+    "38(3)(b)",
     "38(1)(b)",
-    "38(1)(d)"
+    "38(1)(c)"
    ],
    "found": true
   },
   {
-   "q": "Till what age does a child need a child seat?",
+   "bank": 64,
+   "q": "What should you do while turning to a road on the left?",
    "expected": [
-    "5(8)"
+    "8(1)(a)",
+    "8(1)(b)",
+    "8(1)(c)",
+    "8(1)(d)"
    ],
    "got": [
-    "5(8)",
-    "5(7)",
-    "2(1)(a)"
+    "8(1)(b)",
+    "8(1)(c)",
+    "4(2)"
    ],
    "found": true
   },
   {
-   "q": "Does the person sitting behind on a motorcycle need a helmet?",
-   "expected": [
-    "5(9)"
+   "bank": 66,
+   "q": "What is the validity of a pollution under control certificate?",
+   "expected": [],
+   "got": [
+    "38(3)(a)",
+    "38(1)(f)",
+    "40(b)(xv)"
    ],
+   "found": true
+  },
+  {
+   "bank": 68,
+   "q": "You are driving with the headlight in high beam at night and a vehicle approaches from the opposite direction. What should you do?",
+   "expected": [
+    "31(4)"
+   ],
+   "got": [
+    "31(4)",
+    "31(1)",
+    "31(3)(ii)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 72,
+   "q": "What is the minimum age for a licence to drive a motor cycle without gear?",
+   "expected": [],
    "got": [
     "5(9)",
     "5(16)",
-    "5(7)"
-   ],
-   "found": true
-  },
-  {
-   "q": "How far should I stay behind a fire engine that is on an emergency call?",
-   "expected": [
-    "27(6)"
-   ],
-   "got": [
-    "27(6)",
-    "27(7)",
-    "27(4)(v)"
-   ],
-   "found": true
-  },
-  {
-   "q": "Can an ambulance jump a red light?",
-   "expected": [
-    "27(3)",
-    "27(3)(i)"
-   ],
-   "got": [
-    "27(5)(a)",
-    "12(1)(f)",
-    "27(5)(b)"
+    "5(8)"
    ],
    "found": false
   },
   {
-   "q": "A fire engine and an ambulance reach a junction together. Which one goes first?",
+   "bank": 74,
+   "q": "What should you do when you see the traffic sign of a school?",
    "expected": [
-    "27(4)",
-    "27(4)(v)",
-    "27(4)(vi)"
-   ],
-   "got": [
-    "27(4)(v)",
-    "27(2)",
-    "27(5)(a)"
-   ],
-   "found": false
-  },
-  {
-   "q": "Can I overtake on a curve where I can't see ahead?",
-   "expected": [
-    "14(5)(d)"
-   ],
-   "got": [
-    "14(5)(d)",
-    "14(5)(a)",
-    "14(8)"
-   ],
-   "found": true
-  },
-  {
-   "q": "Is overtaking near a school allowed?",
-   "expected": [
-    "14(5)(h)"
+    "16(5)"
    ],
    "got": [
     "14(5)(h)",
+    "7(1)(c)",
+    "7(1)(b)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 76,
+   "q": "How shall the driver of a two wheeler signal while turning to the left?",
+   "expected": [
+    "11(2)(iii)",
+    "8(1)(a)"
+   ],
+   "got": [
+    "8(1)(c)",
+    "11(2)(iii)",
+    "8(1)(e)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 81,
+   "q": "For how long is the one time tax for a new car paid?",
+   "expected": [],
+   "got": [
+    "38(4)",
+    "38(1)(b)",
+    "5(1)"
+   ],
+   "found": false
+  },
+  {
+   "bank": 83,
+   "q": "What should be ensured before overtaking a vehicle?",
+   "expected": [
+    "14(1)",
     "14(3)",
+    "14(5)(a)",
+    "14(5)(d)",
+    "14(6)"
+   ],
+   "got": [
+    "14(3)",
+    "14(5)(a)",
+    "14(9)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 86,
+   "q": "What should you do when your vehicle is being overtaken?",
+   "expected": [
+    "14(9)",
+    "4(4)"
+   ],
+   "got": [
+    "14(9)",
+    "14(3)",
+    "14(2)(a)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 90,
+   "q": "When is the hand brake to be used?",
+   "expected": [],
+   "got": [
+    "5(17)",
+    "11(2)(i)",
+    "17(2)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 92,
+   "q": "Are more than two persons on a two wheeler allowed?",
+   "expected": [],
+   "got": [
+    "30(1)",
+    "32(2)",
+    "5(15)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 94,
+   "q": "You want to overtake a vehicle near a hospital. Will you blow the horn?",
+   "expected": [
+    "14(5)(h)",
+    "23(4)(a)"
+   ],
+   "got": [
+    "14(8)",
+    "14(5)(h)",
+    "27(5)(b)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 98,
+   "q": "What is the minimum age for a driving licence for transport vehicles?",
+   "expected": [],
+   "got": [
+    "38(1)(a)",
+    "5(8)",
+    "38(3)(a)"
+   ],
+   "found": false
+  },
+  {
+   "bank": 108,
+   "q": "What should you do when school buses are stopped for picking up or setting down students?",
+   "expected": [],
+   "got": [
+    "22(2)(f)",
+    "22(1)(vii)",
+    "2(1)(j)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 110,
+   "q": "What should a driver do when a blind person crosses the road holding a white cane?",
+   "expected": [],
+   "got": [
+    "25(2)",
+    "6(4)",
+    "13(4)"
+   ],
+   "found": false
+  },
+  {
+   "bank": 112,
+   "q": "Within how many hours must an accident be reported to the police station?",
+   "expected": [],
+   "got": [
+    "40(c)(iii)",
+    "29(3)(b)",
+    "29(4)(iv)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 125,
+   "q": "What must a motor cycle have to carry a pillion rider?",
+   "expected": [],
+   "got": [
+    "5(9)",
+    "5(16)",
+    "5(17)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 132,
+   "q": "What is the punishment for carrying overload in goods carriages?",
+   "expected": [],
+   "got": [
+    "32(3)",
+    "32(2)",
+    "34"
+   ],
+   "found": false
+  },
+  {
+   "bank": 134,
+   "q": "Can a taxi driver refuse a journey because the distance is short?",
+   "expected": [],
+   "got": [
+    "18(1)",
+    "4(8)",
+    "17(3)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 136,
+   "q": "Whom do you give way to at an intersection where there is no signal light or police man?",
+   "expected": [
+    "9(2)",
+    "15(2)"
+   ],
+   "got": [
+    "9(2)(a)",
+    "12(2)(a)(iii)",
+    "12(3)(c)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 138,
+   "q": "What should you do at an intersection where the yellow signal light is blinking?",
+   "expected": [
+    "12(3)(c)"
+   ],
+   "got": [
+    "12(3)(c)",
+    "12(1)(e)(iii)",
+    "12(3)(a)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 140,
+   "q": "What should a vehicle do where the road is marked with a continuous yellow line?",
+   "expected": [
+    "6(4)",
+    "6(6)",
+    "14(5)(c)"
+   ],
+   "got": [
+    "22(2)(j)",
+    "6(4)",
+    "22(1)(viii)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 142,
+   "q": "Which vehicles get precedence on gradient roads?",
+   "expected": [
+    "21(1)",
+    "21(1)(i)",
+    "21(1)(ii)"
+   ],
+   "got": [
+    "21(1)(i)",
+    "21(1)(ii)",
     "14(5)(f)"
    ],
    "found": true
   },
   {
-   "q": "Someone is overtaking me. Can I speed up?",
+   "bank": 144,
+   "q": "Whom shall the driver of a tractor not carry?",
    "expected": [
-    "14(9)"
+    "32(1)"
    ],
    "got": [
-    "14(4)",
-    "14(9)",
-    "14(3)"
+    "32(1)",
+    "32(3)",
+    "32(2)"
    ],
    "found": true
   },
   {
-   "q": "What does a flashing red signal mean?",
+   "bank": 146,
+   "q": "To whom shall the driver give preference while entering a main road from a branch road?",
+   "expected": [
+    "15(1)",
+    "7(1)(c)",
+    "7(2)",
+    "7(4)"
+   ],
+   "got": [
+    "7(1)(d)",
+    "15(1)",
+    "9(2)(b)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 148,
+   "q": "When can you overtake a vehicle through the left side?",
+   "expected": [
+    "14(2)",
+    "14(2)(a)",
+    "14(2)(b)",
+    "14(2)(c)"
+   ],
+   "got": [
+    "14(2)(c)",
+    "14(2)(a)",
+    "14(2)(b)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 150,
+   "q": "What is tail-gating?",
+   "expected": [
+    "17(1)"
+   ],
+   "got": [
+    "2(1)(r)",
+    "12(1)(e)(i)",
+    "2(1)(f)"
+   ],
+   "found": false
+  },
+  {
+   "bank": 152,
+   "q": "When can a vehicle be seized by authorised officers?",
+   "expected": [],
+   "got": [
+    "24(1)",
+    "38(4)",
+    "31(3)(i)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 155,
+   "q": "On which road is driving in reverse gear prohibited?",
+   "expected": [
+    "18(3)",
+    "18(1)",
+    "18(2)",
+    "20(2)"
+   ],
+   "got": [
+    "18(2)",
+    "18(3)",
+    "18(1)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 156,
+   "q": "What is the punishment for drunken driving?",
+   "expected": [],
+   "got": [
+    "40(b)(x)",
+    "5(12)",
+    "40(b)(xii)"
+   ],
+   "found": false
+  },
+  {
+   "bank": 157,
+   "q": "Can you take a pillion on a learner's licence for motor cycle?",
+   "expected": [],
+   "got": [
+    "5(9)",
+    "37(2)",
+    "5(16)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 158,
+   "q": "Which insurance must cover all motor vehicles?",
+   "expected": [],
+   "got": [
+    "38(1)(d)",
+    "5(1)",
+    "38(3)(b)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 159,
+   "q": "What is the minimum distance to be kept from the vehicle going in front?",
+   "expected": [
+    "17(1)"
+   ],
+   "got": [
+    "17(1)",
+    "4(8)",
+    "17(3)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 163,
+   "q": "What does a blinking red traffic light mean?",
    "expected": [
     "12(1)(e)",
     "12(1)(e)(i)",
@@ -228,507 +745,238 @@
    ],
    "got": [
     "12(1)(e)(i)",
-    "12(1)(e)(iii)",
-    "12(1)(e)"
-   ],
-   "found": false
-  },
-  {
-   "q": "The amber light is blinking. Do I have to stop?",
-   "expected": [
-    "12(3)(c)"
-   ],
-   "got": [
-    "12(3)(b)",
-    "12(3)(a)",
-    "12(3)(c)"
-   ],
-   "found": false
-  },
-  {
-   "q": "My indicator is broken. How do I show that I am turning right?",
-   "expected": [
-    "11(2)(ii)",
-    "11(2)"
-   ],
-   "got": [
-    "8(2)(a)",
-    "7(2)",
-    "8(1)(a)"
+    "12(3)(c)",
+    "12(1)(a)"
    ],
    "found": true
   },
   {
-   "q": "How far from a junction do I have to park?",
-   "expected": [
-    "22(2)(d)"
-   ],
-   "got": [
-    "22(2)(d)",
-    "22(1)(iv)",
-    "22(2)(k)"
-   ],
-   "found": true
-  },
-  {
-   "q": "Can I park next to a car that is already parked at the side?",
-   "expected": [
-    "22(2)(n)"
-   ],
-   "got": [
-    "22(2)(n)",
-    "22(2)(l)",
-    "22(2)(i)"
-   ],
-   "found": true
-  },
-  {
-   "q": "Can I use the disabled parking spot if I'm quick?",
-   "expected": [
-    "22(2)(q)"
-   ],
-   "got": [
-    "22(2)(e)",
-    "22(2)(q)",
-    "22(2)(o)"
-   ],
-   "found": true
-  },
-  {
-   "q": "Can I watch a movie while driving?",
-   "expected": [
-    "5(11)"
-   ],
-   "got": [
-    "5(11)",
-    "35(2)",
-    "14(3)"
-   ],
-   "found": true
-  },
-  {
-   "q": "Is it wrong to drive too slowly?",
-   "expected": [
-    "16(4)"
-   ],
-   "got": [
-    "16(4)",
-    "16(5)",
-    "18(2)"
-   ],
-   "found": true
-  },
-  {
-   "q": "How should I drive in heavy rain?",
-   "expected": [
-    "16(2)",
-    "17(3)"
-   ],
-   "got": [
-    "16(2)",
-    "17(3)",
-    "4(5)"
-   ],
-   "found": true
-  },
-  {
-   "q": "Can I stay on high beam in the city at night?",
-   "expected": [
-    "31(3)(ii)",
-    "31(4)"
-   ],
-   "got": [
-    "31(3)(ii)",
-    "31(4)",
-    "19(1)"
-   ],
-   "found": false
-  },
-  {
-   "q": "The railway gate has started coming down. Can I still go across?",
-   "expected": [
-    "19(3)"
-   ],
-   "got": [
-    "19(4)",
-    "19(3)",
-    "19(2)(iii)"
-   ],
-   "found": true
-  },
-  {
-   "q": "Can I leave after a small accident if nobody is hurt?",
-   "expected": [
-    "29(2)(v)"
-   ],
-   "got": [
-    "29(2)(v)",
-    "29(2)(iv)",
-    "29(2)"
-   ],
-   "found": true
-  },
-  {
-   "q": "Someone is injured in the crash. Who should I call?",
-   "expected": [
-    "29(3)(b)",
-    "29(2)(iv)"
-   ],
-   "got": [
-    "29(2)(iv)",
-    "29(3)(b)",
-    "29(4)(iii)"
-   ],
-   "found": true
-  },
-  {
-   "q": "Can workers ride in the back of a goods truck if they pay?",
-   "expected": [
-    "32(3)"
-   ],
-   "got": [
-    "32(3)",
-    "32(2)",
-    "32(1)"
-   ],
-   "found": true
-  },
-  {
-   "q": "Mud is covering my number plate. Is that a problem?",
-   "expected": [
-    "36(2)"
-   ],
-   "got": [
-    "36(4)",
-    "36(2)",
-    "36(1)"
-   ],
-   "found": true
-  },
-  {
-   "q": "Can I stop inside the yellow box at a junction?",
-   "expected": [
-    "22(1)(viii)"
-   ],
-   "got": [
-    "22(1)(viii)",
-    "22(2)(j)",
-    "22(1)(v)"
-   ],
-   "found": true
-  },
-  {
-   "q": "Do I have to stop for people crossing where there is no signal?",
-   "expected": [
-    "39(1)",
-    "8(1)(f)",
-    "8(2)(e)"
-   ],
-   "got": [
-    "39(2)",
-    "22(1)(iv)",
-    "13(4)"
-   ],
-   "found": true
-  },
-  {
-   "q": "Can I sell vegetables from my van on the road?",
-   "expected": [
-    "26(i)"
-   ],
-   "got": [
-    "3",
-    "18(2)",
-    "4(6)"
-   ],
-   "found": false
-  },
-  {
-   "q": "Which lane should trucks keep to?",
-   "expected": [
-    "4(5)"
-   ],
-   "got": [
-    "4(3)",
-    "6(2)",
-    "6(5)"
-   ],
-   "found": true
-  },
-  {
-   "q": "Can I cross a solid white line to pass a slow car?",
-   "expected": [
-    "6(4)",
-    "14(5)(c)",
-    "6(6)"
-   ],
-   "got": [
-    "6(4)",
-    "19(2)(i)",
-    "19(2)(iii)"
-   ],
-   "found": true
-  },
-  {
-   "q": "I am joining a highway from a side road. Who gives way?",
-   "expected": [
-    "15(1)"
-   ],
-   "got": [
-    "7(4)",
-    "4(6)",
-    "7(2)"
-   ],
-   "found": true
-  },
-  {
-   "q": "Can my driving instructor be on the phone while I practise?",
-   "expected": [
-    "37(2)"
-   ],
-   "got": [
-    "37(2)",
-    "37(1)",
-    "11(1)"
-   ],
-   "found": true
-  },
-  {
-   "q": "Can I remove the silencer to make my bike louder?",
-   "expected": [
-    "23(4)(b)",
-    "23(4)(d)"
-   ],
-   "got": [
-    "23(4)(b)",
-    "23(4)(a)",
-    "23(4)(d)"
-   ],
-   "found": true
-  },
-  {
-   "q": "I realised my brakes are faulty while driving. What now?",
-   "expected": [
-    "5(15)"
-   ],
-   "got": [
-    "17(2)",
-    "28(iii)",
-    "28(i)"
-   ],
-   "found": false
-  },
-  {
-   "q": "Can I hold on to a truck while riding my bike?",
-   "expected": [
-    "5(16)"
-   ],
-   "got": [
-    "5(16)",
-    "5(17)",
-    "32(3)"
-   ],
-   "found": true
-  },
-  {
-   "q": "What is the penalty for jumping a red light?",
+   "bank": 166,
+   "q": "What should be checked before starting the engine of a vehicle?",
    "expected": [],
    "got": [
-    "12(1)(f)",
-    "20(3)",
-    "31(3)(ii)"
+    "15(4)",
+    "8(3)(b)",
+    "4(8)"
    ],
    "found": false
   },
   {
-   "q": "How many points are deducted for speeding?",
+   "bank": 167,
+   "q": "What is the maximum permissible speed of a motor cycle?",
    "expected": [],
    "got": [
-    "33",
-    "16(5)",
+    "16(3)(i)",
+    "16(3)(ii)",
+    "33"
+   ],
+   "found": false
+  },
+  {
+   "bank": 169,
+   "q": "What is the maximum permissible speed of a motor car near an educational institution?",
+   "expected": [
+    "16(5)"
+   ],
+   "got": [
+    "16(3)(i)",
+    "16(3)(ii)",
+    "22(2)(f)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 170,
+   "q": "Can the load project on both sides when lorries are loaded?",
+   "expected": [
+    "35(3)"
+   ],
+   "got": [
+    "35(3)",
+    "35(1)",
+    "35(2)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 171,
+   "q": "What is the maximum distance allowed between towing and towed vehicles?",
+   "expected": [
+    "30(3)"
+   ],
+   "got": [
+    "30(3)",
+    "30(2)",
+    "30(1)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 172,
+   "q": "The vehicle in front of you is moving very slowly and the road ahead is clear for overtaking. From which side do you pass?",
+   "expected": [
+    "14(2)",
+    "14(2)(a)",
+    "14(2)(b)",
+    "14(2)(c)"
+   ],
+   "got": [
+    "14(8)",
+    "14(2)(c)",
+    "14(2)(a)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 173,
+   "q": "What is the maximum speed permitted for vehicles towing another vehicle?",
+   "expected": [
+    "30(2)"
+   ],
+   "got": [
+    "30(2)",
+    "30(1)",
+    "30(3)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 175,
+   "q": "What is the maximum permissible speed of a light motor vehicle?",
+   "expected": [],
+   "got": [
+    "16(3)(i)",
+    "16(3)(ii)",
     "22(2)(b)"
    ],
    "found": false
   },
   {
-   "q": "What documents do I need to apply for a learner's licence?",
+   "bank": 181,
+   "q": "What is the maximum permissible speed of heavy motor vehicles?",
    "expected": [],
    "got": [
-    "38(1)(c)",
-    "38(1)(a)",
-    "40(b)(i)"
+    "16(3)(i)",
+    "16(3)(ii)",
+    "22(2)(b)"
    ],
    "found": false
   },
   {
-   "q": "Can the police tow my car away without telling me?",
+   "bank": 184,
+   "q": "You are on a long downhill slope. What should you do to help control the speed of your vehicle?",
    "expected": [],
    "got": [
-    "30(1)",
-    "30(4)",
-    "24(1)"
-   ],
-   "found": true
-  },
-  {
-   "q": "How much alcohol can I drink before driving?",
-   "expected": [],
-   "got": [
-    "5(12)",
-    "40(b)(x)",
-    "34"
+    "21(1)(ii)",
+    "21(1)(i)",
+    "14(9)"
    ],
    "found": false
   },
   {
-   "q": "What is the speed limit for a motorcycle in the city?",
+   "bank": 185,
+   "q": "What must you hold to supervise a learner driver?",
    "expected": [],
    "got": [
-    "33",
-    "22(2)(b)",
-    "16(3)(i)"
-   ],
-   "found": true
-  },
-  {
-   "q": "Is third party insurance compulsory?",
-   "expected": [],
-   "got": [
-    "24(2)",
-    "38(1)(d)",
-    "27(4)(vii)"
-   ],
-   "found": false
-  },
-  {
-   "q": "How do I get a duplicate registration certificate?",
-   "expected": [],
-   "got": [
-    "36(3)",
-    "38(1)(c)",
-    "38(3)(b)"
-   ],
-   "found": false
-  },
-  {
-   "q": "How old can a diesel car be in Delhi?",
-   "expected": [],
-   "got": [
-    "34",
+    "37(2)",
     "5(8)",
-    "35(2)"
-   ],
-   "found": false
-  },
-  {
-   "q": "Can I fit a bull bar on my SUV?",
-   "expected": [],
-   "got": [
-    "35(2)",
-    "23(4)(c)",
-    "26(ii)"
-   ],
-   "found": false
-  },
-  {
-   "q": "Is an international driving permit valid in India?",
-   "expected": [],
-   "got": [
-    "40(d)",
-    "14(5)(b)",
-    "14(5)(a)"
-   ],
-   "found": false
-  },
-  {
-   "q": "How do I complain about a traffic police officer who asked for a bribe?",
-   "expected": [],
-   "got": [
-    "24(1)",
-    "38(4)",
-    "38(5)"
-   ],
-   "found": false
-  },
-  {
-   "q": "Who pays for the damage after an accident?",
-   "expected": [],
-   "got": [
-    "29(4)(iii)",
-    "29(3)(g)",
-    "29(3)"
+    "40(c)(i)"
    ],
    "found": true
   },
   {
-   "q": "What is the helmet standard, ISI or DOT?",
-   "expected": [],
+   "bank": 186,
+   "q": "Who has right of way on a roundabout?",
+   "expected": [
+    "10(1)"
+   ],
+   "got": [
+    "10(1)",
+    "2(1)(l)",
+    "10(4)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 187,
+   "q": "Is it essential to wear a helmet while driving a two wheeler?",
+   "expected": [
+    "5(9)"
+   ],
    "got": [
     "5(9)",
-    "19(1)",
-    "27(2)"
-   ],
-   "found": false
-  },
-  {
-   "q": "How do I choose a fancy registration number?",
-   "expected": [],
-   "got": [
-    "36(3)",
-    "36(2)",
-    "36(4)"
-   ],
-   "found": false
-  },
-  {
-   "q": "How many hours can a truck driver work in a day?",
-   "expected": [],
-   "got": [
-    "32(3)",
-    "32(2)",
-    "30(2)"
+    "5(15)",
+    "31(1)"
    ],
    "found": true
   },
   {
-   "q": "Do electric cars get a green number plate?",
-   "expected": [],
+   "bank": 188,
+   "q": "When shall you sound the horn of your vehicle?",
+   "expected": [
+    "23(2)",
+    "23(3)"
+   ],
    "got": [
-    "36(1)",
-    "36(4)",
-    "36(2)"
+    "23(3)",
+    "23(2)",
+    "23(4)(a)"
    ],
    "found": true
   },
   {
-   "q": "What is the fare for an auto rickshaw per kilometre?",
-   "expected": [],
-   "got": [
-    "33",
-    "16(5)",
-    "19(1)"
+   "bank": 190,
+   "q": "You are overtaking a car at night. How do you avoid dazzling other road users?",
+   "expected": [
+    "31(4)"
    ],
-   "found": false
+   "got": [
+    "31(4)",
+    "14(1)",
+    "5(3)"
+   ],
+   "found": true
   },
   {
-   "q": "Can I return a phone I bought online?",
-   "expected": [],
-   "got": [
-    "37(1)",
-    "37(2)",
-    "38(1)(c)"
+   "bank": 193,
+   "q": "Are you allowed to park on a footpath or in front of a hospital?",
+   "expected": [
+    "22(2)(c)",
+    "22(2)(f)"
    ],
-   "found": false
+   "got": [
+    "22(2)(k)",
+    "22(2)(c)",
+    "22(2)(f)"
+   ],
+   "found": true
   },
   {
-   "q": "How do I bake a chocolate cake?",
-   "expected": [],
-   "got": [
-    "8(3)(a)(ii)",
-    "8(3)(a)(iv)",
-    "8(3)(c)"
+   "bank": 196,
+   "q": "A vehicle comes up quickly behind, flashing head lamps. What should you do?",
+   "expected": [
+    "14(9)",
+    "4(4)"
    ],
-   "found": false
+   "got": [
+    "31(4)",
+    "31(5)",
+    "14(8)"
+   ],
+   "found": true
+  },
+  {
+   "bank": 198,
+   "q": "Why should you keep well back from the vehicle in front in rain?",
+   "expected": [
+    "17(3)"
+   ],
+   "got": [
+    "17(3)",
+    "17(1)",
+    "16(2)"
+   ],
+   "found": true
   }
  ]
 }
