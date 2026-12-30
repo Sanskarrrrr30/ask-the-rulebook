@@ -44,15 +44,15 @@ class Amendments(unittest.TestCase):
 
 class Questions(unittest.TestCase):
     def test_every_expected_answer_is_a_real_clause(self):
-        for name in ("tuning", "first-test", "official"):
+        for name in ("tuning", "first-test", "official", "final"):
             for item in json.loads((ROOT / f"questions/{name}.json").read_text("utf8")):
                 for clause in item["a"]:
                     self.assertIn(clause, CLAUSES, item["q"])
 
-    def test_no_question_is_in_both_sets(self):
+    def test_no_question_is_in_two_sets(self):
         sets = [{i["q"].lower() for i in json.loads((ROOT / f"questions/{n}.json").read_text("utf8"))}
-                for n in ("tuning", "first-test")]
-        self.assertFalse(sets[0] & sets[1])
+                for n in ("tuning", "first-test", "official", "final")]
+        self.assertEqual(len(set().union(*sets)), sum(map(len, sets)))
 
 
 if __name__ == "__main__":
