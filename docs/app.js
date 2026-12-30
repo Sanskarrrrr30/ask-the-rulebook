@@ -15,12 +15,23 @@ const date = (iso) => new Date(iso).toLocaleDateString("en-IN", { day: "numeric"
 const changed = (clause) => clause.amended &&
   make("p", { class: "changed" }, `Wording as changed by ${clause.amended.notification}, ${date(clause.amended.date)}`);
 
-const regulations = await fetch("rules.json").then((r) => r.json());
-const clauses = new Map(regulations.flatMap((r) => r.clauses.map((c) => [c.id, { ...c, reg: r }])));
+async function getJson(url) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`${url}: ${response.status}`);
+  return response.json();
+}
 
 // ---- the rulebook ----
 
-$("#regulations").append(...regulations.map((r) =>
+let clauses = new Map();
+const rulebook = getJson("rules.json").then((regulations) => {
+  clauses = new Map(regulations.flatMap((r) => r.clauses.map((c) => [c.id, { ...c, reg: r }])));
+  $("#regulations").append(...regulations.map(regulation));
+});
+rulebook.catch(() => $("#regulations").append(
+  make("p", {}, "The rulebook didn't load. Check your connection and refresh the page.")));
+
+const regulation = (r) =>
   make("details", { class: "reg", id: `reg-${r.number}` },
     make("summary", {}, make("b", {}, String(r.number)), make("span", {}, r.title)),
     make("div", { class: "clauses" }, ...r.clauses.map((c) =>
@@ -28,7 +39,7 @@ $("#regulations").append(...regulations.map((r) =>
         make("p", { class: "n" }, c.id),
         c.plain ? make("p", { class: "p" }, c.plain) : null,
         make("p", { class: "law" }, c.text),
-        changed(c)))))));
+        changed(c)))));
 
 function openInRulebook(id) {
   document.querySelector(".clause.here")?.classList.remove("here");
@@ -47,9 +58,10 @@ function ruleCard({ id }) {
   link.addEventListener("click", (event) => { event.preventDefault(); openInRulebook(id); });
   return make("li", { class: "rule" },
     make("div", { class: "stone", "aria-hidden": "true" }, make("span", {}, "RULE"), make("b", {}, String(clause.reg.number))),
-    make("div", {},
+    make("div", { class: "says" },
       make("p", { class: "where" }, `Regulation ${id}, ${clause.reg.title}`),
-      make("h3", {}, clause.plain || clause.text),
+      make("h3", {}, clause.plain || clause.text)),
+    make("div", { class: "text" },
       make("p", { class: "law" }, ...(opening ? [`${opening} `, make("mark", {}, clause.text)] : [clause.text])),
       changed(clause),
       link));
@@ -67,10 +79,10 @@ function warningSign() {
 function show({ best, found, note, error }) {
   if (error) {
     answer.replaceChildren(make("div", { class: "waiting" }, make("h2", {}, "The search didn't load"),
-      make("p", {}, "Check your connection and ask again. You can still read every rule below.")));
+      make("p", {}, "Check your connection and ask again.")));
   } else if (found) {
     answer.replaceChildren(make("h2", {}, "What the rulebook says"),
-      make("p", {}, "The three closest rules, best match first. Check that one fits your situation."), cards(best));
+      make("p", {}, "Best match first, then two more that may apply. Check that one fits your situation."), cards(best));
   } else {
     answer.replaceChildren(
       make("div", { class: "none" }, warningSign(),
@@ -92,7 +104,8 @@ function showWaiting(part = 0) {
     make("progress", { max: "1", value: String(part), "aria-label": "Download" })));
 }
 
-worker.onmessage = ({ data }) => {
+worker.onmessage = async ({ data }) => {
+  if (data.id !== undefined) await rulebook.catch(() => { data = { id: data.id, error: true }; });
   if (data.progress !== undefined) {
     if (answer.getAttribute("aria-busy") === "true") showWaiting(data.progress);
   } else if (data.id === latest) {
@@ -110,7 +123,11 @@ function ask(question) {
   history.replaceState(null, "", `#q=${encodeURIComponent(question)}`);
   answer.hidden = false;
   answer.setAttribute("aria-busy", "true");
-  if (!loaded) { answer.replaceChildren(); showWaiting(); }
+  if (!loaded) {
+    answer.replaceChildren();
+    showWaiting();
+    answer.scrollIntoView({ block: "nearest" }); // on a phone the progress bar would be off screen
+  }
   worker.postMessage({ id: ++latest, question });
 }
 
@@ -119,36 +136,45 @@ for (const button of document.querySelectorAll(".examples button")) {
   button.addEventListener("click", () => ask(button.textContent));
 }
 
-function openFromAddress() {
-  const address = location.hash;
+async function openFromAddress() {
   try {
-    if (address.startsWith("#q=")) ask(decodeURIComponent(address.slice(3)));
-    else if (clauses.has(decodeURIComponent(address.slice(6)))) openInRulebook(decodeURIComponent(address.slice(6)));
-  } catch { /* a broken link: just show the page */ }
+    const address = decodeURIComponent(location.hash);
+    if (address.startsWith("#q=")) return ask(address.slice(3));
+    await rulebook;
+    if (address.startsWith("#rule-") && clauses.has(address.slice(6))) openInRulebook(address.slice(6));
+  } catch { /* a broken link or no connection: just show the page */ }
 }
-openFromAddress();
+// Pressing Ask before this script has loaded reloads the page with ?q=...
+const early = new URLSearchParams(location.search).get("q");
+if (early) {
+  history.replaceState(null, "", location.pathname);
+  ask(early);
+} else openFromAddress();
 addEventListener("hashchange", openFromAddress);
 
 // ---- score ----
 
-const score = await fetch("score.json").then((r) => r.json());
 const outcome = (q) => {
   if (!q.expected.length) return q.found ? ["miss", "Should have said no"] : ["", "Said no, correctly"];
   if (!q.found) return ["miss", "Wrongly said no"];
   const place = q.got.findIndex((id) => q.expected.includes(id));
   return place < 0 ? ["miss", "Missed"] : ["", ["Right, first", "Right, second", "Right, third"][place]];
 };
-const shown = score.questions.filter((q) => q.expected.length && q.found && q.got.some((id) => q.expected.includes(id))).length;
-$("#score").append(
-  make("p", {}, `It was tested on ${score.questions.length} questions from Maharashtra's official learner's licence question bank that it had never seen. ` +
-    `The rulebook answers ${score.answerable} of them. The right rule was among the three shown for ${shown}.`),
-  make("p", {}, `The other ${score.unanswerable} aren't in the rulebook. It correctly said so for ${score.refused} and offered an unrelated rule for ${score.unanswerable - score.refused}.`),
-  make("div", { class: "tablebox" }, make("table", {},
-    make("thead", {}, make("tr", {}, make("th", {}, "Way of searching"), make("th", {}, "Right rule first"), make("th", {}, "In the top three"))),
-    make("tbody", {}, ...score.methods.map((m, i) => make("tr", i === score.methods.length - 1 ? { class: "live" } : {},
-      make("th", { scope: "row" }, m.name), make("td", {}, `${m.first} of ${score.answerable}`), make("td", {}, `${m.firstThree} of ${score.answerable}`)))))),
-  make("details", { class: "all" }, make("summary", {}, `See all ${score.questions.length} questions and results`),
-    make("ul", {}, ...score.questions.map((q) => {
-      const [kind, text] = outcome(q);
-      return make("li", {}, make("span", { class: kind }, text), make("span", {}, q.q));
-    }))));
+function showScore(score) {
+  const shown = score.questions.filter((q) => q.expected.length && q.found && q.got.some((id) => q.expected.includes(id))).length;
+  $("#score").append(
+    make("p", {}, `It was tested on ${score.questions.length} questions from Maharashtra's official learner's licence question bank that it had never seen. ` +
+      `The rulebook answers ${score.answerable} of them. The right rule was among the three shown for ${shown}.`),
+    make("p", {}, `The other ${score.unanswerable} aren't in the rulebook. It correctly said so for ${score.refused} and offered an unrelated rule for ${score.unanswerable - score.refused}.`),
+    make("div", { class: "tablebox" }, make("table", {},
+      make("thead", {}, make("tr", {}, make("th", {}, "Way of searching"), make("th", {}, "Right rule first"), make("th", {}, "In the top three"))),
+      make("tbody", {}, ...score.methods.map((m, i) => make("tr", i === score.methods.length - 1 ? { class: "live" } : {},
+        make("th", { scope: "row" }, m.name), make("td", {}, `${m.first} of ${score.answerable}`), make("td", {}, `${m.firstThree} of ${score.answerable}`)))))),
+    make("details", { class: "all" }, make("summary", {}, `See all ${score.questions.length} questions and results`),
+      make("ul", {}, ...score.questions.map((q) => {
+        const [kind, text] = outcome(q);
+        return make("li", {}, make("span", { class: kind }, text), make("span", {}, q.q));
+      }))));
+}
+getJson("score.json").then(showScore)
+  .catch(() => $("#score").append(make("p", {}, "The score didn't load. It is also in the README on GitHub.")));

@@ -35,7 +35,11 @@ async function load() {
   return createRulebook({ regulations, topics, check: await createChecker(ort, model, vocab) });
 }
 
-onmessage = async ({ data: { id, question } }) => {
+// One question at a time: the model can't run twice at once.
+let queue = Promise.resolve();
+onmessage = ({ data }) => { queue = queue.then(() => answer(data)); };
+
+async function answer({ id, question }) {
   try {
     ready ??= load();
     const book = await ready;
@@ -44,4 +48,4 @@ onmessage = async ({ data: { id, question } }) => {
     ready = undefined; // so the next question tries again
     postMessage({ id, error: String(error) });
   }
-};
+}

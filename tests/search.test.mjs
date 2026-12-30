@@ -46,3 +46,9 @@ test("odd input doesn't break it", async () => {
     assert.equal(typeof (await book.ask(question)).found, "boolean");
   }
 });
+
+test("a question in Hindi gets told to use English", async () => {
+  const { found, note } = await book.ask("क्या हेलमेट ज़रूरी है?");
+  assert.equal(found, false);
+  assert.match(note, /English/);
+});

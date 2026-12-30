@@ -82,8 +82,9 @@ export function createRulebook({ regulations, topics, check }) {
       const candidates = rank(byKeyword(question)).slice(0, CANDIDATES).map((i) => passages[i]);
       const scores = await check(question, candidates.map((p) => p.plain || p.text));
       const best = rank(scores).map((i) => ({ ...candidates[i], score: scores[i] }));
-      const topic = outside.find((t) => t.test.test(question));
-      return { best, found: !topic && best[0].score >= THRESHOLD, note: topic?.say };
+      const note = /[a-z]/i.test(question) ? outside.find((t) => t.test.test(question))?.say
+        : "This page only understands questions in English.";
+      return { best, found: !note && best[0].score >= THRESHOLD, note };
     },
   };
 }
