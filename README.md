@@ -4,11 +4,17 @@ India's driving rules are 40 regulations of legal English. Ask a question in you
 
 **[Try it](https://sanskarrrrr30.github.io/ask-the-rulebook/)**. The first question downloads 34 MB, and after that each answer takes under a second on a laptop.
 
-![A question about parking near a junction, answered by regulation 22(2)(d)](images/answer.png)
+![The question box, on a highway sign over a night road](images/home.jpg)
+
+![A question about parking near a junction, answered by regulation 22(2)(d)](images/answer.jpg)
 
 It never writes an answer of its own. Every result is a clause from the [Motor Vehicles (Driving) Regulations, 2017](https://archive.org/details/in.gazette.central.e.2017-06-23.176975), with the changes made in 2020 and 2024.
 
-![A question about fines, which the rulebook does not answer](images/refusal.png)
+![A question about fines, which the rulebook does not answer](images/refusal.jpg)
+
+You can also read the whole rulebook. Each regulation has its own road sign, and picking one opens the rule in plain words and legal text.
+
+![The 40 regulations as a wall of road signs](images/signs.jpg)
 
 ## How often is it right?
 
