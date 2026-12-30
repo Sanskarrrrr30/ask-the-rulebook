@@ -44,7 +44,7 @@ class Amendments(unittest.TestCase):
 
 class Questions(unittest.TestCase):
     def test_every_expected_answer_is_a_real_clause(self):
-        for name in ("tuning", "test"):
+        for name in ("tuning", "test", "official"):
             for item in json.loads((ROOT / f"questions/{name}.json").read_text("utf8")):
                 for clause in item["a"]:
                     self.assertIn(clause, CLAUSES, item["q"])
