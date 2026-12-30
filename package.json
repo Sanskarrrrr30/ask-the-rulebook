@@ -1,0 +1,13 @@
+{
+  "name": "ask-the-rulebook",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "vectors": "node src/build_vectors.mjs",
+    "evaluate": "node src/evaluate.mjs",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "onnxruntime-web": "1.22.0"
+  }
+}
