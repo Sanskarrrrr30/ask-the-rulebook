@@ -39,8 +39,15 @@ def read_lines():
                     yield page.page_number, line
 
 
+# Words the PDF prints with no space between them.
+GLUED = {"rightof": "right of", "crossingafter": "crossing after", "whenthe": "when the",
+         "durationat": "duration at", "and133": "and 133", "‘U’turns": "‘U’ turns"}
+
+
 def tidy(text):
     text = re.sub(r"\s+", " ", text)
+    for wrong, right in GLUED.items():
+        text = text.replace(wrong, right)
     text = re.sub(r"\s+([,;:.])", r"\1", text)
     text = re.sub(r"([,:;])\s*[-–—]+$", r"\1", text.strip())
     return re.sub(r"\s*[-–—]+$", ":", text).strip()
