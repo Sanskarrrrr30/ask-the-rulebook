@@ -1,14 +1,18 @@
 [
   {
-    "pattern": "\\b(what|how much|how many|amount).*\\b(fine|challan|penalty|punishment)\\b|\\b(fined|fine for|penalty for)\\b|\\bpay.*challan\\b",
-    "say": "The driving rules say what you must do. They don't set fines or penalties; those are in the Motor Vehicles Act, 1988."
+    "pattern": "\\b(what|how much|how many|amount)\\b.*\\b(fines?|challan|penalty|punishment|points)\\b|\\b(fined|fine for|penalty for|punishment for)\\b|\\bpay\\b.*\\bchallan\\b",
+    "say": "These rules say what drivers must do. They don't set fines or punishments: those are in the Motor Vehicles Act, 1988."
   },
   {
-    "pattern": "\\b(renew|apply|get|need)\\b.*\\b(licen[cs]e|permit)\\b|\\blicen[cs]e (needed|required)\\b|\\b(age|how old)\\b.*\\b(drive|ride)\\b",
-    "say": "Getting or renewing a licence isn't covered here. That is in the Motor Vehicles Act, 1988 and the Central Motor Vehicles Rules, 1989."
+    "pattern": "\\b(renew|apply|get|need|needed|required|validity|valid|age)\\b.*\\b(licen[cs]e|driving permit)\\b|\\blicen[cs]e\\b.*\\b(needed|required|valid)\\b|\\b(what|minimum) age\\b.*\\b(drive|driving|licen[cs]e)\\b|\\bhow old\\b.*\\b(drive|ride)\\b",
+    "say": "Getting, renewing or qualifying for a licence isn't covered here. That is in the Motor Vehicles Act, 1988 and the Central Motor Vehicles Rules, 1989."
   },
   {
-    "pattern": "\\b(transfer|convert|register)\\b.*\\b(car|bike|vehicle|registration|cng)\\b|\\binsurance\\b.*\\b(cost|price)\\b",
-    "say": "Registering, changing or insuring a vehicle isn't covered here. That is in the Motor Vehicles Act, 1988 and the Central Motor Vehicles Rules, 1989."
+    "pattern": "^(?!.*\\b(near|school|hospital|tow|towing|pulling|pass|passing|construction)\\b).*\\b(speed limit|(maximum|top|permissible) speed)\\b.*\\b(for|of|on|in)\\b",
+    "say": "These rules don't list a speed limit for each road or vehicle. They say to follow the limit on the signs and the one your local authority has notified (regulation 16(3))."
+  },
+  {
+    "pattern": "\\b(transfer|convert|register|duplicate|choose)\\b.*\\b(car|bike|vehicle|registration|cng)\\b|\\binsurance\\b.*\\b(cost|price|compulsory|mandatory)\\b|\\b(road|vehicle|car) tax\\b",
+    "say": "Registering, changing, taxing or insuring a vehicle isn't covered here. That is in the Motor Vehicles Act, 1988 and the Central Motor Vehicles Rules, 1989."
   }
 ]

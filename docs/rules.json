@@ -7,12 +7,14 @@
    {
     "id": "1(1)",
     "page": 16,
-    "text": "These regulations may be called the Motor Vehicles (Driving) Regulations, 2017."
+    "text": "These regulations may be called the Motor Vehicles (Driving) Regulations, 2017.",
+    "plain": "These rules are called the Motor Vehicles (Driving) Regulations, 2017."
    },
    {
     "id": "1(2)",
     "page": 16,
-    "text": "They shall come into force on the date of its publication in the Official Gazette."
+    "text": "They shall come into force on the date of its publication in the Official Gazette.",
+    "plain": "The rules apply from the day they were published, 23 June 2017."
    }
   ]
  },
@@ -29,112 +31,134 @@
    {
     "id": "2(1)(a)",
     "page": 16,
-    "text": "“Act” means the Motor Vehicles Act, 1988 (59 of 1988);"
+    "text": "“Act” means the Motor Vehicles Act, 1988 (59 of 1988);",
+    "plain": "\"Act\" means the Motor Vehicles Act, 1988."
    },
    {
     "id": "2(1)(b)",
     "page": 16,
-    "text": "“carriageway” means the part or parts of a road normally used by vehicular traffic, whether separated from one another by a dividing strip or a difference of level or not;"
+    "text": "“carriageway” means the part or parts of a road normally used by vehicular traffic, whether separated from one another by a dividing strip or a difference of level or not;",
+    "plain": "\"Carriageway\" is the part of the road that vehicles normally use."
    },
    {
     "id": "2(1)(c)",
     "page": 16,
-    "text": "“construction zone” means a section of the roadway where the construction activity is in progress or declared to be undertaken and which may comprise of work space, traffic space or buffer space;"
+    "text": "“construction zone” means a section of the roadway where the construction activity is in progress or declared to be undertaken and which may comprise of work space, traffic space or buffer space;",
+    "plain": "\"Construction zone\" is a stretch of road where building or repair work is going on."
    },
    {
     "id": "2(1)(d)",
     "page": 16,
-    "text": "“heavy vehicle” means a heavy goods vehicle or heavy passenger motor vehicle as defined in clauses (16) and (17), respectively, of section 2 of the Act;"
+    "text": "“heavy vehicle” means a heavy goods vehicle or heavy passenger motor vehicle as defined in clauses (16) and (17), respectively, of section 2 of the Act;",
+    "plain": "\"Heavy vehicle\" means a heavy goods vehicle or heavy passenger vehicle, such as a big truck or bus."
    },
    {
     "id": "2(1)(e)",
     "page": 16,
-    "text": "“intersection” means any level crossroad, junction or fork, including the open areas formed by such crossroads, junctions or forks;"
+    "text": "“intersection” means any level crossroad, junction or fork, including the open areas formed by such crossroads, junctions or forks;",
+    "plain": "\"Intersection\" is any crossroad, junction or fork."
    },
    {
     "id": "2(1)(f)",
     "page": 16,
-    "text": "“longitudinal marking” means the road marking which is provided along the movement of traffic on carriageway;"
+    "text": "“longitudinal marking” means the road marking which is provided along the movement of traffic on carriageway;",
+    "plain": "\"Longitudinal marking\" is a line painted along the road, in the direction of traffic."
    },
    {
     "id": "2(1)(g)",
     "page": 16,
-    "text": "“major district roads” means the important roads within a district of a State notified as such by the State Government;"
+    "text": "“major district roads” means the important roads within a district of a State notified as such by the State Government;",
+    "plain": "\"Major district roads\" are important district roads named by the State Government."
    },
    {
     "id": "2(1)(h)",
     "page": 16,
-    "text": "“major road” means the highway, road or street designated as such by any highway authority or local authority within its jurisdiction;"
+    "text": "“major road” means the highway, road or street designated as such by any highway authority or local authority within its jurisdiction;",
+    "plain": "\"Major road\" is a road named as major by the local or highway authority."
    },
    {
     "id": "2(1)(i)",
     "page": 16,
-    "text": "“national highways” means the highways specified in the Schedule to the National Highways Act, 1956 or any other highway declared as national highway under sub-section (2) of section 2 of the said Act;"
+    "text": "“national highways” means the highways specified in the Schedule to the National Highways Act, 1956 or any other highway declared as national highway under sub-section (2) of section 2 of the said Act;",
+    "plain": "\"National highways\" are the highways declared as such under the National Highways Act."
    },
    {
     "id": "2(1)(j)",
     "page": 16,
-    "text": "“parking” means the bringing of a vehicle to a stationary position and causing it to wait for any purpose other than that of immediately taking up or setting down persons, goods or luggage, and includes stopping for more than three minutes;"
+    "text": "“parking” means the bringing of a vehicle to a stationary position and causing it to wait for any purpose other than that of immediately taking up or setting down persons, goods or luggage, and includes stopping for more than three minutes;",
+    "plain": "Keeping a vehicle still for more than three minutes counts as parking. So does waiting for anything other than picking up or dropping people or goods."
    },
    {
     "id": "2(1)(k)",
     "page": 16,
-    "text": "“rider” or “passenger” means a person travelling on a motor vehicle otherwise than as a driver of that vehicle, whether for hire or reward or otherwise;"
+    "text": "“rider” or “passenger” means a person travelling on a motor vehicle otherwise than as a driver of that vehicle, whether for hire or reward or otherwise;",
+    "plain": "\"Rider\" or \"passenger\" means anyone in or on the vehicle except the driver."
    },
    {
     "id": "2(1)(l)",
     "page": 16,
-    "text": "“right of way” means the right of a vehicle or any other road user to proceed in a lawful manner in preference to another vehicle or any other road user approaching under such circumstances of direction, speed and proximity as to give rise to danger or collision unless one grants precedence to one over the other;"
+    "text": "“right of way” means the right of a vehicle or any other road user to proceed in a lawful manner in preference to another vehicle or any other road user approaching under such circumstances of direction, speed and proximity as to give rise to danger or collision unless one grants precedence to one over the other;",
+    "plain": "\"Right of way\" means you may go first and others must let you."
    },
    {
     "id": "2(1)(m)",
     "page": 16,
-    "text": "“road” includes bridges, tunnels, lay-bys, ferry facilities, interchanges, roundabouts, traffic islands, road dividers, all traffic lanes, acceleration lanes, deceleration lanes, median strips, overpasses, underpasses, approaches, entrance and exit ramps, toll plazas, and a road under construction, but does not include any private road;"
+    "text": "“road” includes bridges, tunnels, lay-bys, ferry facilities, interchanges, roundabouts, traffic islands, road dividers, all traffic lanes, acceleration lanes, deceleration lanes, median strips, overpasses, underpasses, approaches, entrance and exit ramps, toll plazas, and a road under construction, but does not include any private road;",
+    "plain": "\"Road\" includes bridges, tunnels, roundabouts, ramps and toll plazas, but not private roads."
    },
    {
     "id": "2(1)(n)",
     "page": 16,
-    "text": "“road marking” means the lines, patterns, words except road signs which are applied or attached to the carriageway or kerbs or to objects within or adjacent to the carriageway for controlling, warning, guiding and informing the road users;"
+    "text": "“road marking” means the lines, patterns, words except road signs which are applied or attached to the carriageway or kerbs or to objects within or adjacent to the carriageway for controlling, warning, guiding and informing the road users;",
+    "plain": "\"Road marking\" means the lines, patterns and words painted on the road."
    },
    {
     "id": "2(1)(o)",
     "page": 16,
-    "text": "“road user” includes a person driving or travelling on the road in a vehicle or otherwise and a pedestrian;"
+    "text": "“road user” includes a person driving or travelling on the road in a vehicle or otherwise and a pedestrian;",
+    "plain": "\"Road user\" means drivers, passengers and people on foot."
    },
    {
     "id": "2(1)(p)",
     "page": 16,
-    "text": "“silence zone” means an area or locality notified by the competent authority where the use of sound signal is prohibited;"
+    "text": "“silence zone” means an area or locality notified by the competent authority where the use of sound signal is prohibited;",
+    "plain": "\"Silence zone\" is an area where using the horn is banned."
    },
    {
     "id": "2(1)(q)",
     "page": 16,
-    "text": "“state highways” means the arterial roads of a State notified as such by the State Government;"
+    "text": "“state highways” means the arterial roads of a State notified as such by the State Government;",
+    "plain": "\"State highways\" are roads named as such by the State Government."
    },
    {
     "id": "2(1)(r)",
     "page": 16,
-    "text": "“stopping” means halting a vehicle for a very short duration out of free will, either to allow passengers to board or alight or for quick loading or unloading of goods;"
+    "text": "“stopping” means halting a vehicle for a very short duration out of free will, either to allow passengers to board or alight or for quick loading or unloading of goods;",
+    "plain": "\"Stopping\" is a very short halt to let people on or off, or to load quickly."
    },
    {
     "id": "2(1)(s)",
     "page": 17,
-    "text": "“traffic” includes vehicles of every description and other carriages and conveyances, pedestrians, processions, ridden or herded animals, and all other forms of road traffic using any road or highway for the purpose of travel;"
+    "text": "“traffic” includes vehicles of every description and other carriages and conveyances, pedestrians, processions, ridden or herded animals, and all other forms of road traffic using any road or highway for the purpose of travel;",
+    "plain": "\"Traffic\" includes vehicles, pedestrians, processions and animals on the road."
    },
    {
     "id": "2(1)(t)",
     "page": 17,
-    "text": "“traffic island” means a physical provision and road markings marked on a carriageway, at or near an intersection to regulate the vehicular traffic;"
+    "text": "“traffic island” means a physical provision and road markings marked on a carriageway, at or near an intersection to regulate the vehicular traffic;",
+    "plain": "\"Traffic island\" is the raised or marked area near a junction that guides vehicles."
    },
    {
     "id": "2(1)(u)",
     "page": 17,
-    "text": "“traversed marking” means the road marking which is provided across the carriageway."
+    "text": "“traversed marking” means the road marking which is provided across the carriageway.",
+    "plain": "\"Traversed marking\" is a line painted across the road."
    },
    {
     "id": "2(2)",
     "page": 17,
-    "text": "Any words or expressions used in these regulations, but not defined, shall have the same meaning as assigned to them in the Act."
+    "text": "Any words or expressions used in these regulations, but not defined, shall have the same meaning as assigned to them in the Act.",
+    "plain": "Words not explained here mean what the Motor Vehicles Act says they mean."
    }
   ]
  },
@@ -146,7 +170,8 @@
    {
     "id": "3",
     "page": 17,
-    "text": "No vehicle shall be driven, stopped or parked on a road or in a public place in such a manner as is likely to endanger the safety of, or cause inconvenience to, other road users."
+    "text": "No vehicle shall be driven, stopped or parked on a road or in a public place in such a manner as is likely to endanger the safety of, or cause inconvenience to, other road users.",
+    "plain": "Don't drive, stop or park in a way that puts other people in danger or gets in their way."
    }
   ]
  },
@@ -158,42 +183,50 @@
    {
     "id": "4(1)",
     "page": 17,
-    "text": "Every vehicle or combination of vehicles, while moving on a road, shall have a driver."
+    "text": "Every vehicle or combination of vehicles, while moving on a road, shall have a driver.",
+    "plain": "Every moving vehicle must have a driver."
    },
    {
     "id": "4(2)",
     "page": 17,
-    "text": "A motor vehicle shall be driven on the carriageway: Provided that on dual carriageways, the vehicle shall be driven on the left carriageway unless otherwise directed by the police officer in uniform for the time being on the duty or by appropriate road signs."
+    "text": "A motor vehicle shall be driven on the carriageway: Provided that on dual carriageways, the vehicle shall be driven on the left carriageway unless otherwise directed by the police officer in uniform for the time being on the duty or by appropriate road signs.",
+    "plain": "Drive on the road itself. On a divided road, use the left side."
    },
    {
     "id": "4(3)",
     "page": 17,
-    "text": "Unless road signs or markings indicate otherwise, the driver shall keep the vehicle as far as possible to the left of the carriageway, and shall allow all traffic, which is proceeding in the opposite direction, to pass on his right side."
+    "text": "Unless road signs or markings indicate otherwise, the driver shall keep the vehicle as far as possible to the left of the carriageway, and shall allow all traffic, which is proceeding in the opposite direction, to pass on his right side.",
+    "plain": "Keep to the left side of the road and let oncoming traffic pass on your right."
    },
    {
     "id": "4(4)",
     "page": 17,
-    "text": "The driver shall keep the vehicle to the left while being overtaken and when approaching a bend or a hill and when his view ahead is restricted."
+    "text": "The driver shall keep the vehicle to the left while being overtaken and when approaching a bend or a hill and when his view ahead is restricted.",
+    "plain": "Keep left while someone overtakes you, and near a bend, a hill or anywhere you can't see far ahead."
    },
    {
     "id": "4(5)",
     "page": 17,
-    "text": "A heavy vehicle or speed restricted vehicle shall be driven in the left lane on a carriageway with several lanes in one direction, except when overtaking an obstruction or a slower moving vehicle: Provided that the driver shall return to the left lane as soon as he is safely past the obstruction or the slower moving vehicle, as the case may be."
+    "text": "A heavy vehicle or speed restricted vehicle shall be driven in the left lane on a carriageway with several lanes in one direction, except when overtaking an obstruction or a slower moving vehicle: Provided that the driver shall return to the left lane as soon as he is safely past the obstruction or the slower moving vehicle, as the case may be.",
+    "plain": "Trucks, buses and other heavy or slow vehicles must keep to the left lane, except while overtaking."
    },
    {
     "id": "4(6)",
     "page": 17,
-    "text": "A vehicle shall not be driven on a road declared “One Way”, except in the direction specified by the signage."
+    "text": "A vehicle shall not be driven on a road declared “One Way”, except in the direction specified by the signage.",
+    "plain": "On a one way street, drive only in the direction shown on the sign."
    },
    {
     "id": "4(7)",
     "page": 17,
-    "text": "No driver shall pull, push or drive a vehicle against the flow of traffic, except when specifically directed to do so either through a traffic sign erected by an appropriate authority or by a police officer in uniform for the time being on duty."
+    "text": "No driver shall pull, push or drive a vehicle against the flow of traffic, except when specifically directed to do so either through a traffic sign erected by an appropriate authority or by a police officer in uniform for the time being on duty.",
+    "plain": "Don't drive, push or pull a vehicle on the wrong side, against the traffic, unless a sign or police officer tells you to."
    },
    {
     "id": "4(8)",
     "page": 17,
-    "text": "The driver shall keep at a safe distance from a reversing vehicle and not move toward it before the reversing vehicle has completed its backward motion."
+    "text": "The driver shall keep at a safe distance from a reversing vehicle and not move toward it before the reversing vehicle has completed its backward motion.",
+    "plain": "Stay clear of a vehicle that is reversing until it has finished."
    }
   ]
  },
@@ -205,92 +238,110 @@
    {
     "id": "5(1)",
     "page": 17,
-    "text": "Every driver shall at all times drive the vehicle with due care and caution."
+    "text": "Every driver shall at all times drive the vehicle with due care and caution.",
+    "plain": "Always drive carefully."
    },
    {
     "id": "5(2)",
     "page": 17,
-    "text": "The driver shall ensure that at the time of driving a vehicle, he is in full control of his physical and mental abilities and physically and mentally fully fit to drive a vehicle."
+    "text": "The driver shall ensure that at the time of driving a vehicle, he is in full control of his physical and mental abilities and physically and mentally fully fit to drive a vehicle.",
+    "plain": "Drive only when you are physically and mentally fit and in full control. Don't drive if you are ill, sleepy or too tired."
    },
    {
     "id": "5(3)",
     "page": 17,
-    "text": "The driver shall at all times maintain a good lookout and concentrate on the road and the traffic and avoid any activity which distracts, or is likely to distract, his attention."
+    "text": "The driver shall at all times maintain a good lookout and concentrate on the road and the traffic and avoid any activity which distracts, or is likely to distract, his attention.",
+    "plain": "Keep your eyes and mind on the road. Avoid anything that distracts you."
    },
    {
     "id": "5(4)",
     "page": 17,
-    "text": "The driver and the riders shall take special care and precautions to ensure the safety of the most vulnerable road users such as pedestrians, cyclists, children, the elderly and the differently abled persons."
+    "text": "The driver and the riders shall take special care and precautions to ensure the safety of the most vulnerable road users such as pedestrians, cyclists, children, the elderly and the differently abled persons.",
+    "plain": "Take extra care around pedestrians, cyclists, children, old people and people with disabilities."
    },
    {
     "id": "5(5)",
     "page": 17,
-    "text": "The driver shall ensure that his vehicle, while moving or when stationary, does not cause any hindrance or undue inconvenience to other road users or to the occupants of any properties."
+    "text": "The driver shall ensure that his vehicle, while moving or when stationary, does not cause any hindrance or undue inconvenience to other road users or to the occupants of any properties.",
+    "plain": "Your vehicle must not block or trouble other road users or people living nearby."
    },
    {
     "id": "5(6)",
     "page": 17,
-    "text": "The driver shall ensure that his view is not obstructed and his hearing is not impaired by passengers, animals, the load, equipment in the vehicle or by the condition of the vehicle."
+    "text": "The driver shall ensure that his view is not obstructed and his hearing is not impaired by passengers, animals, the load, equipment in the vehicle or by the condition of the vehicle.",
+    "plain": "Make sure passengers, pets, luggage or things in the vehicle don't block your view or hearing."
    },
    {
     "id": "5(7)",
     "page": 17,
-    "text": "The driver shall ensure that he and the other occupants of the vehicle wears seat belts, if provided in the vehicle."
+    "text": "The driver shall ensure that he and the other occupants of the vehicle wears seat belts, if provided in the vehicle.",
+    "plain": "The driver and everyone else in the car, front seat and back seat, must wear seat belts if the vehicle has them."
    },
    {
     "id": "5(8)",
     "page": 17,
-    "text": "The driver shall ensure that a child up to twelve years of age is seated in an appropriate child restraint system, wherever provided."
+    "text": "The driver shall ensure that a child up to twelve years of age is seated in an appropriate child restraint system, wherever provided.",
+    "plain": "Children up to twelve years old must sit in a child seat, where one is provided."
    },
    {
     "id": "5(9)",
     "page": 17,
-    "text": "Wherever provided by or under the law, the rider of a motor cycle, with or without a side car, and the pillion- rider and occupant of the side car shall wear protective head gear (helmet) or such other safety device as specified under any law for the time being in force."
+    "text": "Wherever provided by or under the law, the rider of a motor cycle, with or without a side car, and the pillion- rider and occupant of the side car shall wear protective head gear (helmet) or such other safety device as specified under any law for the time being in force.",
+    "plain": "The rider and the person sitting behind on a motorcycle or scooter must wear helmets, where the law requires it."
    },
    {
     "id": "5(10)",
     "page": 17,
-    "text": "The driver shall ensure that loud music is not played in the vehicle."
+    "text": "The driver shall ensure that loud music is not played in the vehicle.",
+    "plain": "Don't play loud music in the vehicle."
    },
    {
     "id": "5(11)",
     "page": 17,
-    "text": "The driver shall not watch digital motion pictures or videos while driving, except where required for route navigation: Provided that the driver shall use a device for route navigation in such a manner as not to distract his attention from driving."
+    "text": "The driver shall not watch digital motion pictures or videos while driving, except where required for route navigation: Provided that the driver shall use a device for route navigation in such a manner as not to distract his attention from driving.",
+    "plain": "Don't watch films or videos while driving. A screen is allowed only for maps and navigation, and it must not distract you."
    },
    {
     "id": "5(12)",
     "page": 18,
-    "text": "The driver shall strictly comply with the laws for the time being in force relating to prohibition on consumption of alcohol and drugs and smoking, and also ensure compliance thereto by the other crew, riders and passengers, if any."
+    "text": "The driver shall strictly comply with the laws for the time being in force relating to prohibition on consumption of alcohol and drugs and smoking, and also ensure compliance thereto by the other crew, riders and passengers, if any.",
+    "plain": "Follow the laws against drinking alcohol, taking drugs and smoking while driving, and make sure your passengers do too. Don't drive drunk."
    },
    {
     "id": "5(13)",
     "page": 18,
-    "text": "The driver shall take care of himself and the passengers of the vehicle, when getting into or out of a vehicle so as to ensure his own safety and the safety of the other staff, the passengers and other road users."
+    "text": "The driver shall take care of himself and the passengers of the vehicle, when getting into or out of a vehicle so as to ensure his own safety and the safety of the other staff, the passengers and other road users.",
+    "plain": "Take care when getting in or out of the vehicle, so that you, your passengers and others stay safe."
    },
    {
     "id": "5(14)",
     "page": 18,
-    "text": "The driver shall not, in any public place, drive a vehicle which, to his knowledge, has a defect, or which he could have discovered by exercising ordinary care, and on account of which defect the driving of the vehicle is likely to cause undue danger to the safety of the occupants of the vehicles or other road users."
+    "text": "The driver shall not, in any public place, drive a vehicle which, to his knowledge, has a defect, or which he could have discovered by exercising ordinary care, and on account of which defect the driving of the vehicle is likely to cause undue danger to the safety of the occupants of the vehicles or other road users.",
+    "plain": "Don't drive a vehicle that you know, or could have found out, has a dangerous fault."
    },
    {
     "id": "5(15)",
     "page": 18,
-    "text": "If a technical defect is discovered in a vehicle while it is being driven, the driver shall take the vehicle off the road in the quickest possible manner: Provided that powered two wheelers may be pushed to safety in a situation of discovery of a technical defect during driving."
+    "text": "If a technical defect is discovered in a vehicle while it is being driven, the driver shall take the vehicle off the road in the quickest possible manner: Provided that powered two wheelers may be pushed to safety in a situation of discovery of a technical defect during driving.",
+    "plain": "If something goes wrong with the vehicle while driving, such as brake failure, get it off the road as quickly as you can. Two wheelers may be pushed to safety."
    },
    {
     "id": "5(16)",
     "page": 18,
-    "text": "While riding or driving a motor cycle or a three wheeler, the driver or the rider shall not hold on to or push any other vehicle."
+    "text": "While riding or driving a motor cycle or a three wheeler, the driver or the rider shall not hold on to or push any other vehicle.",
+    "plain": "On a motorcycle or auto, don't hold on to or push another vehicle."
    },
    {
     "id": "5(17)",
     "page": 18,
-    "text": "The driver of a motor cycle or a three wheeler shall at all times hold the handle bar with both hands except when signalling the manoeuvre as specified in regulation 9."
+    "text": "The driver of a motor cycle or a three wheeler shall at all times hold the handle bar with both hands except when signalling the manoeuvre as specified in regulation 9.",
+    "plain": "Keep both hands on the handlebar of a motorcycle or auto, except when giving a hand signal. No one-handed riding."
    },
    {
     "id": "5(18)",
     "page": 18,
-    "text": "The driver may take his feet off the pedals or foot rests only if the road conditions so require or safely permit."
+    "text": "The driver may take his feet off the pedals or foot rests only if the road conditions so require or safely permit.",
+    "plain": "Take your feet off the pedals or foot rests only if the road makes it necessary or it is safe."
    }
   ]
  },
@@ -302,37 +353,44 @@
    {
     "id": "6(1)",
     "page": 18,
-    "text": "Where any road is marked by lanes for movement of traffic, the driver shall drive within the lane, and change lanes only after giving a proper signal or road marking or signage."
+    "text": "Where any road is marked by lanes for movement of traffic, the driver shall drive within the lane, and change lanes only after giving a proper signal or road marking or signage.",
+    "plain": "Stay in your lane. Change lanes only after signalling."
    },
    {
     "id": "6(2)",
     "page": 18,
-    "text": "Where any lane is marked specially for a class of vehicles, a vehicle of that class shall drive in that lane only."
+    "text": "Where any lane is marked specially for a class of vehicles, a vehicle of that class shall drive in that lane only.",
+    "plain": "If a lane is marked for your type of vehicle, use only that lane."
    },
    {
     "id": "6(3)",
     "page": 18,
-    "text": "Where a lane has been marked for a specified class of vehicles or for a special purpose, no other vehicle of any other class shall be driven in that lane."
+    "text": "Where a lane has been marked for a specified class of vehicles or for a special purpose, no other vehicle of any other class shall be driven in that lane.",
+    "plain": "Don't drive in a lane reserved for other vehicles, such as a bus lane or cycle lane."
    },
    {
     "id": "6(4)",
     "page": 18,
-    "text": "Where a road is divided by a longitudinal yellow or white solid line, the driver, proceeding in the same direction and trying to overtake another vehicle ahead, shall not cross the said yellow or white solid line."
+    "text": "Where a road is divided by a longitudinal yellow or white solid line, the driver, proceeding in the same direction and trying to overtake another vehicle ahead, shall not cross the said yellow or white solid line.",
+    "plain": "Don't cross a solid yellow or white line to overtake."
    },
    {
     "id": "6(5)",
     "page": 18,
-    "text": "While approaching inter-sections, where turning lanes are marked with a single solid line, the driver shall ensure that the vehicle remains in the lane meant for the direction of manoeuvre."
+    "text": "While approaching inter-sections, where turning lanes are marked with a single solid line, the driver shall ensure that the vehicle remains in the lane meant for the direction of manoeuvre.",
+    "plain": "Near a junction, stay in the turning lane for the direction you are going."
    },
    {
     "id": "6(6)",
     "page": 18,
-    "text": "The driver shall not drive on or over a single or double longitudinal solid line, or on a painted traffic island except in case of obstructions on the road."
+    "text": "The driver shall not drive on or over a single or double longitudinal solid line, or on a painted traffic island except in case of obstructions on the road.",
+    "plain": "Don't drive on or over a solid line, single or double, or a painted traffic island, unless the road is blocked."
    },
    {
     "id": "6(7)",
     "page": 18,
-    "text": "On a road having a single broken line along with a solid line, the driver of the vehicle driving on the left of broken line may cross the broken line in order to overtake, but shall return to his lane after completing the manoeuvre, observing the safety precautions specified in regulation 12."
+    "text": "On a road having a single broken line along with a solid line, the driver of the vehicle driving on the left of broken line may cross the broken line in order to overtake, but shall return to his lane after completing the manoeuvre, observing the safety precautions specified in regulation 12.",
+    "plain": "If the broken line is on your side, you may cross it to overtake, then return to your lane."
    }
   ]
  },
@@ -349,37 +407,44 @@
    {
     "id": "7(1)(a)",
     "page": 18,
-    "text": "stop before crossing the transverse “STOP” line preceding the “STOP” sign;"
+    "text": "stop before crossing the transverse “STOP” line preceding the “STOP” sign;",
+    "plain": "At a STOP sign, stop before the stop line."
    },
    {
     "id": "7(1)(b)",
     "page": 18,
-    "text": "in case a “STOP” line is not marked, or is marked but is not visible, stop immediately before “STOP” sign;"
+    "text": "in case a “STOP” line is not marked, or is marked but is not visible, stop immediately before “STOP” sign;",
+    "plain": "If there is no stop line, or you can't see it, stop just before the STOP sign."
    },
    {
     "id": "7(1)(c)",
     "page": 18,
-    "text": "give way to traffic on the major road; and"
+    "text": "give way to traffic on the major road; and",
+    "plain": "At a STOP sign, let traffic on the main road go first."
    },
    {
     "id": "7(1)(d)",
     "page": 18,
-    "text": "enter the major road only when the way ahead is clear."
+    "text": "enter the major road only when the way ahead is clear.",
+    "plain": "After a STOP sign, enter the main road only when the way is clear."
    },
    {
     "id": "7(2)",
     "page": 18,
-    "text": "Where a “Give Way” sign is displayed on the road, supplemented by a single or double broken transverse “Give Way” road marking, the driver shall slowdown, give way to traffic on the road he is approaching, and proceed cautiously."
+    "text": "Where a “Give Way” sign is displayed on the road, supplemented by a single or double broken transverse “Give Way” road marking, the driver shall slowdown, give way to traffic on the road he is approaching, and proceed cautiously.",
+    "plain": "At a Give Way sign, slow down, let traffic on the other road go first, and go on carefully."
    },
    {
     "id": "7(3)",
     "page": 18,
-    "text": "If there is no pedestrian crossing marked before the “Give Way” sign or “STOP” sign, the driver shall give way to the pedestrians."
+    "text": "If there is no pedestrian crossing marked before the “Give Way” sign or “STOP” sign, the driver shall give way to the pedestrians.",
+    "plain": "If there is no zebra crossing before a STOP or Give Way sign, let people on foot go first."
    },
    {
     "id": "7(4)",
     "page": 18,
-    "text": "the vehicle emerging onto a road from a property bordering thereon shall give way to the motor vehicles and other traffic already running on that road."
+    "text": "the vehicle emerging onto a road from a property bordering thereon shall give way to the motor vehicles and other traffic already running on that road.",
+    "plain": "When coming out of a house, shop or other property onto the road, let the traffic already on the road go first."
    }
   ]
  },
@@ -401,32 +466,38 @@
    {
     "id": "8(1)(a)",
     "page": 19,
-    "text": "a driver who wishes to turn left shall clearly and in good time indicate his intention to turn left either by using direction indicator or giving appropriate hand signal;"
+    "text": "a driver who wishes to turn left shall clearly and in good time indicate his intention to turn left either by using direction indicator or giving appropriate hand signal;",
+    "plain": "Before turning left, signal early with your indicator or your hand."
    },
    {
     "id": "8(1)(b)",
     "page": 19,
-    "text": "before turning left, the driver shall, in reasonable time, move to the left most lane or use a slip lane, where provided;"
+    "text": "before turning left, the driver shall, in reasonable time, move to the left most lane or use a slip lane, where provided;",
+    "plain": "Before turning left, move to the left lane, or use the slip road if there is one."
    },
    {
     "id": "8(1)(c)",
     "page": 19,
-    "text": "while driving on a multi-lane road, where direction arrows pointing to the left are marked on the road, the driver shall use that lane while taking a left turn;"
+    "text": "while driving on a multi-lane road, where direction arrows pointing to the left are marked on the road, the driver shall use that lane while taking a left turn;",
+    "plain": "If the road has a lane with left arrows, use that lane to turn left."
    },
    {
     "id": "8(1)(d)",
     "page": 19,
-    "text": "before moving into the left lane, the driver shall keep in view the traffic to his left and behind him, and change the lane only after giving a left-turn signal;"
+    "text": "before moving into the left lane, the driver shall keep in view the traffic to his left and behind him, and change the lane only after giving a left-turn signal;",
+    "plain": "Before moving into the left lane, check the traffic on your left and behind you, and signal."
    },
    {
     "id": "8(1)(e)",
     "page": 19,
-    "text": "before turning left, the driver shall give way to cyclists and other slow-moving traffic;"
+    "text": "before turning left, the driver shall give way to cyclists and other slow-moving traffic;",
+    "plain": "When turning left, let cyclists and other slow traffic go first."
    },
    {
     "id": "8(1)(f)",
     "page": 19,
-    "text": "at uncontrolled pedestrian crossings, the driver shall give way to the pedestrians before turning left;"
+    "text": "at uncontrolled pedestrian crossings, the driver shall give way to the pedestrians before turning left;",
+    "plain": "When turning left at a crossing with no signal, let pedestrians cross first."
    },
    {
     "id": "8(1)(g)",
@@ -435,7 +506,8 @@
     "amended": {
      "notification": "G.S.R. 38(E)",
      "date": "2024-01-15"
-    }
+    },
+    "plain": "A long vehicle that can't turn from the left lane may turn left from the next lane, watching the traffic on its left."
    },
    {
     "id": "8(2)",
@@ -445,27 +517,32 @@
    {
     "id": "8(2)(a)",
     "page": 19,
-    "text": "the driver who wishes to turn right shall clearly and in good time indicate his intention to turn right by using either the direction indicator or by giving a hand signal;"
+    "text": "the driver who wishes to turn right shall clearly and in good time indicate his intention to turn right by using either the direction indicator or by giving a hand signal;",
+    "plain": "Before turning right, signal early with your indicator or your hand."
    },
    {
     "id": "8(2)(b)",
     "page": 19,
-    "text": "before turning right, the driver shall in good time move to the right most lane;"
+    "text": "before turning right, the driver shall in good time move to the right most lane;",
+    "plain": "Before turning right, move to the right lane in good time."
    },
    {
     "id": "8(2)(c)",
     "page": 19,
-    "text": "while driving on a multi-lane road, where direction arrows pointing to the right are marked on the road, the driver shall remain in that lane while taking right turn;"
+    "text": "while driving on a multi-lane road, where direction arrows pointing to the right are marked on the road, the driver shall remain in that lane while taking right turn;",
+    "plain": "If the road has a lane with right arrows, use that lane to turn right."
    },
    {
     "id": "8(2)(d)",
     "page": 19,
-    "text": "before moving into the right lane, the driver shall keep in mind the traffic on his right and behind him, and change the lane only after giving a right-turn signal;"
+    "text": "before moving into the right lane, the driver shall keep in mind the traffic on his right and behind him, and change the lane only after giving a right-turn signal;",
+    "plain": "Before moving into the right lane, check the traffic on your right and behind you, and signal."
    },
    {
     "id": "8(2)(e)",
     "page": 19,
-    "text": "at uncontrolled pedestrian crossings, the driver shall give way to pedestrians."
+    "text": "at uncontrolled pedestrian crossings, the driver shall give way to pedestrians.",
+    "plain": "When turning right at a crossing with no signal, let pedestrians cross first."
    },
    {
     "id": "8(3)",
@@ -480,22 +557,26 @@
    {
     "id": "8(3)(a)(i)",
     "page": 19,
-    "text": "where such ‘U’ turn is prohibited by a road sign or a traffic signal;"
+    "text": "where such ‘U’ turn is prohibited by a road sign or a traffic signal;",
+    "plain": "No U-turn where a sign or signal bans it."
    },
    {
     "id": "8(3)(a)(ii)",
     "page": 19,
-    "text": "on a busy road with continuous flow of traffic;"
+    "text": "on a busy road with continuous flow of traffic;",
+    "plain": "No U-turn on a busy road with non-stop traffic."
    },
    {
     "id": "8(3)(a)(iii)",
     "page": 19,
-    "text": "on a major road, highway or expressway; and"
+    "text": "on a major road, highway or expressway; and",
+    "plain": "No U-turn on a main road, highway or expressway."
    },
    {
     "id": "8(3)(a)(iv)",
     "page": 19,
-    "text": "across a continuous single or a double solid line;"
+    "text": "across a continuous single or a double solid line;",
+    "plain": "No U-turn across a solid line."
    },
    {
     "id": "8(3)(b)",
@@ -504,22 +585,26 @@
     "amended": {
      "notification": "G.S.R. 38(E)",
      "date": "2024-01-15"
-    }
+    },
+    "plain": "Make a U-turn only when it is safe. Check your blind spots, your mirrors and the traffic coming towards you."
    },
    {
     "id": "8(3)(c)",
     "page": 19,
-    "text": "the driver shall negotiate the right turn only after giving way to the other road users who have the right of way, including pedestrians and cyclists;"
+    "text": "the driver shall negotiate the right turn only after giving way to the other road users who have the right of way, including pedestrians and cyclists;",
+    "plain": "While making a U-turn, let others who have the right to go first pass, including pedestrians and cyclists."
    },
    {
     "id": "8(3)(d)",
     "page": 19,
-    "text": "the driver shall ensure that he has a clear view of approaching traffic and shall not cause undue inconvenience to the other road users and also ensure safety of other road users;"
+    "text": "the driver shall ensure that he has a clear view of approaching traffic and shall not cause undue inconvenience to the other road users and also ensure safety of other road users;",
+    "plain": "Before a U-turn, make sure you can clearly see traffic coming and won't trouble others."
    },
    {
     "id": "8(3)(e)",
     "page": 19,
-    "text": "a large vehicle may take the ‘U’ turn from the left lane only where permitted."
+    "text": "a large vehicle may take the ‘U’ turn from the left lane only where permitted.",
+    "plain": "Large vehicles may take a U-turn from the left lane only where it is allowed."
    }
   ]
  },
@@ -531,27 +616,32 @@
    {
     "id": "9(1)",
     "page": 19,
-    "text": "The vehicle shall invariably slow down when approaching a road intersection, a road junction, a pedestrian crossing or a road corner, and shall not enter any such intersection, junction or crossing if it is likely to endanger the safety of other road users moving onto, or already on, such intersection, road junction, pedestrian crossing or road corner."
+    "text": "The vehicle shall invariably slow down when approaching a road intersection, a road junction, a pedestrian crossing or a road corner, and shall not enter any such intersection, junction or crossing if it is likely to endanger the safety of other road users moving onto, or already on, such intersection, road junction, pedestrian crossing or road corner.",
+    "plain": "Slow down near a junction, corner or pedestrian crossing. Don't enter if it would put someone in danger."
    },
    {
     "id": "9(2)",
     "page": 20,
-    "text": "At intersections and junctions, vehicles approaching from the right side shall have the right of way: Provided that this sub-regulation shall not apply,"
+    "text": "At intersections and junctions, vehicles approaching from the right side shall have the right of way: Provided that this sub-regulation shall not apply,",
+    "plain": "At a junction with no signal, no signs and no police officer, let vehicles coming from your right go first."
    },
    {
     "id": "9(2)(a)",
     "page": 20,
-    "text": "when the junction or intersection is being regulated by manual signals by anauthorised person, traffic lights or mandatory traffic signs; or"
+    "text": "when the junction or intersection is being regulated by manual signals by anauthorised person, traffic lights or mandatory traffic signs; or",
+    "plain": "The \"right side goes first\" rule doesn't apply where traffic lights, signs or a police officer control the junction."
    },
    {
     "id": "9(2)(b)",
     "page": 20,
-    "text": "when the vehicle is exiting a minor road and entering a major road."
+    "text": "when the vehicle is exiting a minor road and entering a major road.",
+    "plain": "The \"right side goes first\" rule doesn't apply when you come from a small road onto a main road."
    },
    {
     "id": "9(3)",
     "page": 20,
-    "text": "A motor vehicle shall not enter an intersection if the traffic on the intersection has come to a standstill even if it is on the main road or has a signal to proceed."
+    "text": "A motor vehicle shall not enter an intersection if the traffic on the intersection has come to a standstill even if it is on the main road or has a signal to proceed.",
+    "plain": "Don't enter a jammed junction, even if your signal is green or you are on the main road."
    }
   ]
  },
@@ -563,22 +653,26 @@
    {
     "id": "10(1)",
     "page": 20,
-    "text": "While entering a roundabout, traffic already in the roundabout shall have the right of way."
+    "text": "While entering a roundabout, traffic already in the roundabout shall have the right of way.",
+    "plain": "At a roundabout, vehicles already going round have the right to go first. Wait for them before you enter."
    },
    {
     "id": "10(2)",
     "page": 20,
-    "text": "A motor vehicle approaching a roundabout shall choose the lane relevant to the direction of its further movement."
+    "text": "A motor vehicle approaching a roundabout shall choose the lane relevant to the direction of its further movement.",
+    "plain": "Before a roundabout, pick the lane for the direction you want to go."
    },
    {
     "id": "10(3)",
     "page": 20,
-    "text": "The driver shall use indicators when changing lanes within the roundabout."
+    "text": "The driver shall use indicators when changing lanes within the roundabout.",
+    "plain": "Use your indicator when changing lanes in a roundabout."
    },
    {
     "id": "10(4)",
     "page": 20,
-    "text": "While exiting the roundabout, the driver shall follow the procedure specified in sub-regulation (2) of regulation (6) for taking a left turn."
+    "text": "While exiting the roundabout, the driver shall follow the procedure specified in sub-regulation (2) of regulation (6) for taking a left turn.",
+    "plain": "To leave a roundabout, do the same as when turning left."
    }
   ]
  },
@@ -590,32 +684,38 @@
    {
     "id": "11(1)",
     "page": 20,
-    "text": "The driver shall clearly indicate his intention to change course, turn left or right and before making any manoeuvre, using mechanical or electrical devices fitted in the vehicle or by hand signals."
+    "text": "The driver shall clearly indicate his intention to change course, turn left or right and before making any manoeuvre, using mechanical or electrical devices fitted in the vehicle or by hand signals.",
+    "plain": "Signal before you turn, change direction or make any other move, using indicators or your hand."
    },
    {
     "id": "11(2)",
     "page": 20,
-    "text": "In case a mechanical or electrical device in not fitted in the vehicle for giving signals or, the said device is provided but not functioning, the driver shall give manual signals as specified below:"
+    "text": "In case a mechanical or electrical device in not fitted in the vehicle for giving signals or, the said device is provided but not functioning, the driver shall give manual signals as specified below:",
+    "plain": "If your indicator is broken or your vehicle has none, use hand signals."
    },
    {
     "id": "11(2)(i)",
     "page": 20,
-    "text": "to stop, a driver shall raise his right forearm vertically outside of, and to the right of, the vehicle, palm to the right;"
+    "text": "to stop, a driver shall raise his right forearm vertically outside of, and to the right of, the vehicle, palm to the right;",
+    "plain": "Hand signal for stopping: raise your right forearm straight up outside the vehicle, palm to the right."
    },
    {
     "id": "11(2)(ii)",
     "page": 20,
-    "text": "to turn to the right or to drive to the right-hand side of the road in order to pass another vehicle or for any other reason, the driver shall extend his right arm in a horizontal position outside of, and to the right of, his vehicle with the palm of the hand turned to the front;"
+    "text": "to turn to the right or to drive to the right-hand side of the road in order to pass another vehicle or for any other reason, the driver shall extend his right arm in a horizontal position outside of, and to the right of, his vehicle with the palm of the hand turned to the front;",
+    "plain": "Hand signal for turning right: stretch your right arm straight out to the right, palm facing front."
    },
    {
     "id": "11(2)(iii)",
     "page": 20,
-    "text": "to turn to the left or to drive to the left-hand side of the road, the driver shall extend his right arm and rotate it in an anti-clockwise direction;"
+    "text": "to turn to the left or to drive to the left-hand side of the road, the driver shall extend his right arm and rotate it in an anti-clockwise direction;",
+    "plain": "Hand signal for turning left: stretch out your right arm and rotate it anti-clockwise."
    },
    {
     "id": "11(2)(iv)",
     "page": 20,
-    "text": "to indicate to the driver of a vehicle behind him that the latter may overtake, the driver shall extend his right arm and hand horizontally outside of, and to the right of, the vehicle and shall swing the arm backward and forward in a semi-circular motion."
+    "text": "to indicate to the driver of a vehicle behind him that the latter may overtake, the driver shall extend his right arm and hand horizontally outside of, and to the right of, the vehicle and shall swing the arm backward and forward in a semi-circular motion.",
+    "plain": "Hand signal to tell the driver behind to overtake: stretch out your right arm and swing it backward and forward."
    }
   ]
  },
@@ -637,22 +737,26 @@
    {
     "id": "12(1)(a)",
     "page": 20,
-    "text": "a motor vehicle facing the red light of a traffic control signal at an intersection or at a place other than an intersection, shall stop the vehicle before the stop line preceding the pedestrian crossing;"
+    "text": "a motor vehicle facing the red light of a traffic control signal at an intersection or at a place other than an intersection, shall stop the vehicle before the stop line preceding the pedestrian crossing;",
+    "plain": "A red light means stop, before the stop line."
    },
    {
     "id": "12(1)(b)",
     "page": 20,
-    "text": "if the stop line is not marked or, if marked is not visible, the vehicle shall stop before the pedestrian crossing;"
+    "text": "if the stop line is not marked or, if marked is not visible, the vehicle shall stop before the pedestrian crossing;",
+    "plain": "At a red light with no stop line, stop before the zebra crossing."
    },
    {
     "id": "12(1)(c)",
     "page": 20,
-    "text": "if there is no marked pedestrian crossing, the vehicle shall stop before the primary traffic signal;"
+    "text": "if there is no marked pedestrian crossing, the vehicle shall stop before the primary traffic signal;",
+    "plain": "At a red light with no zebra crossing, stop before the signal."
    },
    {
     "id": "12(1)(d)",
     "page": 20,
-    "text": "the vehicle shall move with caution after the green traffic signal turns on;"
+    "text": "the vehicle shall move with caution after the green traffic signal turns on;",
+    "plain": "When the light turns green, move off carefully."
    },
    {
     "id": "12(1)(e)",
@@ -662,27 +766,32 @@
    {
     "id": "12(1)(e)(i)",
     "page": 20,
-    "text": "stop before the stop line preceding the pedestrian crossing;"
+    "text": "stop before the stop line preceding the pedestrian crossing;",
+    "plain": "A flashing or blinking red light means stop before the stop line, then go when it is clear."
    },
    {
     "id": "12(1)(e)(ii)",
     "page": 20,
-    "text": "stop before the pedestrian crossing if the stop line is not marked or, if marked is not visible;"
+    "text": "stop before the pedestrian crossing if the stop line is not marked or, if marked is not visible;",
+    "plain": "At a blinking red light with no stop line, stop before the zebra crossing."
    },
    {
     "id": "12(1)(e)(iii)",
     "page": 20,
-    "text": "stop before the primary traffic signal at the intersection if there is no marked pedestrian crossing;"
+    "text": "stop before the primary traffic signal at the intersection if there is no marked pedestrian crossing;",
+    "plain": "At a blinking red light with no zebra crossing, stop before the signal."
    },
    {
     "id": "12(1)(e)(iv)",
     "page": 21,
-    "text": "drive past the signal or across the pedestrian crossing after giving the right of way to the pedestrians and the vehicles running at the major road;"
+    "text": "drive past the signal or across the pedestrian crossing after giving the right of way to the pedestrians and the vehicles running at the major road;",
+    "plain": "After stopping at a blinking red light, you may go on once pedestrians and main road traffic have passed."
    },
    {
     "id": "12(1)(f)",
     "page": 21,
-    "text": "notwithstanding anything contained in clauses (a) to (d), a motor vehicle may take a left turn and proceed further after giving way to the traffic approaching the intersection from its right side and to the pedestrians and cyclists crossing the intersection on its left side unless a traffic control device or a road sign prohibits a left turn when the red light is on."
+    "text": "notwithstanding anything contained in clauses (a) to (d), a motor vehicle may take a left turn and proceed further after giving way to the traffic approaching the intersection from its right side and to the pedestrians and cyclists crossing the intersection on its left side unless a traffic control device or a road sign prohibits a left turn when the red light is on.",
+    "plain": "You may turn left on a red light after letting traffic from the right, pedestrians and cyclists go, unless a sign or signal bans it."
    },
    {
     "id": "12(2)",
@@ -697,22 +806,26 @@
    {
     "id": "12(2)(a)(i)",
     "page": 21,
-    "text": "drive the vehicle into the intersection or pedestrian crossing only if the way ahead is clear;"
+    "text": "drive the vehicle into the intersection or pedestrian crossing only if the way ahead is clear;",
+    "plain": "On a green light, go only if the way ahead is clear."
    },
    {
     "id": "12(2)(a)(ii)",
     "page": 21,
-    "text": "move only in the direction indicated by the green directional arrow in case a green directional arrow signal is also displayed by a traffic control signal;"
+    "text": "move only in the direction indicated by the green directional arrow in case a green directional arrow signal is also displayed by a traffic control signal;",
+    "plain": "With a green arrow, go only in the direction of the arrow."
    },
    {
     "id": "12(2)(a)(iii)",
     "page": 21,
-    "text": "give way to any pedestrian, who is within the intersection or at an adjacent pedestrian crossing, and to any other vehicle which is within the intersection at the time when the green light turns on;"
+    "text": "give way to any pedestrian, who is within the intersection or at an adjacent pedestrian crossing, and to any other vehicle which is within the intersection at the time when the green light turns on;",
+    "plain": "When the light turns green, first let people and vehicles still in the junction get out of the way."
    },
    {
     "id": "12(2)(b)",
     "page": 21,
-    "text": "when, at an intersection, rapid intermittent flashes of green arrow signal are displayed by a traffic control signal, a motor vehicle facing the flashes of the green arrow signal shall turn only in the direction of the arrow after giving the right of way to pedestrians, cyclists and the vehicles merging in the path which the driver is approaching."
+    "text": "when, at an intersection, rapid intermittent flashes of green arrow signal are displayed by a traffic control signal, a motor vehicle facing the flashes of the green arrow signal shall turn only in the direction of the arrow after giving the right of way to pedestrians, cyclists and the vehicles merging in the path which the driver is approaching.",
+    "plain": "With a flashing green arrow, turn that way only after letting pedestrians, cyclists and joining vehicles go."
    },
    {
     "id": "12(3)",
@@ -722,17 +835,20 @@
    {
     "id": "12(3)(a)",
     "page": 21,
-    "text": "when, at an intersection or at a place other than an intersection, an amber light is on at a traffic control signal, the vehicle facing the amber light shall stop before the stop line preceding the pedestrian crossing;"
+    "text": "when, at an intersection or at a place other than an intersection, an amber light is on at a traffic control signal, the vehicle facing the amber light shall stop before the stop line preceding the pedestrian crossing;",
+    "plain": "A yellow (amber) light means stop before the stop line."
    },
    {
     "id": "12(3)(b)",
     "page": 21,
-    "text": "if a stop line is not marked or, if marked is not visible, the vehicle shall stop before the pedestrian crossing: Provided that if there is no marked pedestrian crossing, the vehicle shall stop before the primary traffic light signal unless it has either crossed the stop line or is so close to the stop line that abrupt stopping may result in a collision with the following vehicle;"
+    "text": "if a stop line is not marked or, if marked is not visible, the vehicle shall stop before the pedestrian crossing: Provided that if there is no marked pedestrian crossing, the vehicle shall stop before the primary traffic light signal unless it has either crossed the stop line or is so close to the stop line that abrupt stopping may result in a collision with the following vehicle;",
+    "plain": "At a yellow light with no stop line, stop before the zebra crossing or the signal, unless you are too close to stop safely."
    },
    {
     "id": "12(3)(c)",
     "page": 21,
-    "text": "a motor vehicle facing rapid intermittent flashes of amber light from a traffic control signal at an intersection or at a place other than an intersection shall slow down and may drive into the intersection or pedestrian crossing with caution after giving way to the pedestrians and vehicles which are already within the intersection."
+    "text": "a motor vehicle facing rapid intermittent flashes of amber light from a traffic control signal at an intersection or at a place other than an intersection shall slow down and may drive into the intersection or pedestrian crossing with caution after giving way to the pedestrians and vehicles which are already within the intersection.",
+    "plain": "A blinking or flashing yellow (amber) light means slow down. You may go on carefully after letting pedestrians and vehicles in the junction pass."
    }
   ]
  },
@@ -744,27 +860,32 @@
    {
     "id": "13(1)",
     "page": 21,
-    "text": "Where a police officer in uniform or any other authorised person is regulating the traffic at an intersection or at a place other than an intersection, the driver shall slowdown the vehicle and follow the directions of the said officer or person."
+    "text": "Where a police officer in uniform or any other authorised person is regulating the traffic at an intersection or at a place other than an intersection, the driver shall slowdown the vehicle and follow the directions of the said officer or person.",
+    "plain": "Where a police officer is directing traffic, slow down and do what the officer says."
    },
    {
     "id": "13(2)",
     "page": 21,
-    "text": "When a “STOP” signal is shown by the police officer in uniform or any other authorised person, the driver shall stop the vehicle before the stop line preceding the pedestrian crossing."
+    "text": "When a “STOP” signal is shown by the police officer in uniform or any other authorised person, the driver shall stop the vehicle before the stop line preceding the pedestrian crossing.",
+    "plain": "When a police officer signals you to stop, stop before the stop line."
    },
    {
     "id": "13(3)",
     "page": 21,
-    "text": "In case the stop line is not marked or, if marked is not visible, the driver shall stop the vehicle before the pedestrian crossing."
+    "text": "In case the stop line is not marked or, if marked is not visible, the driver shall stop the vehicle before the pedestrian crossing.",
+    "plain": "If a police officer stops you and there is no stop line, stop before the zebra crossing."
    },
    {
     "id": "13(4)",
     "page": 21,
-    "text": "In case there is no marked pedestrian crossing, the driver shall stop the vehicle before the approaching road at the junction."
+    "text": "In case there is no marked pedestrian crossing, the driver shall stop the vehicle before the approaching road at the junction.",
+    "plain": "If a police officer stops you and there is no zebra crossing, stop before the junction."
    },
    {
     "id": "13(5)",
     "page": 21,
-    "text": "When a vehicle has stopped in compliance to a “STOP” signal given by the police officer in uniform or any other authorized person, it shall not move further until a signal to proceed is given by the said officer or person."
+    "text": "When a vehicle has stopped in compliance to a “STOP” signal given by the police officer in uniform or any other authorized person, it shall not move further until a signal to proceed is given by the said officer or person.",
+    "plain": "After a police officer stops you, don't move until the officer signals you to go."
    }
   ]
  },
@@ -776,37 +897,44 @@
    {
     "id": "14(1)",
     "page": 21,
-    "text": "A motor vehicle shall not overtake any other road user unless it is safe and not in violation of the provisions of the Act or the rules made thereunder or any other law for the time being in force."
+    "text": "A motor vehicle shall not overtake any other road user unless it is safe and not in violation of the provisions of the Act or the rules made thereunder or any other law for the time being in force.",
+    "plain": "Overtake only when it is safe and legal."
    },
    {
     "id": "14(2)",
     "page": 22,
-    "text": "A vehicle shall be overtaken only from the right side: Provided that a vehicle may be overtaken from the left, if:"
+    "text": "A vehicle shall be overtaken only from the right side: Provided that a vehicle may be overtaken from the left, if:",
+    "plain": "Overtake from the right side only. Overtaking from the left is allowed in just a few cases."
    },
    {
     "id": "14(2)(a)",
     "page": 22,
-    "text": "the vehicle which is to overtake and the vehicle which is to be overtaken are both driving on a multi-lane road and the vehicle ahead can be safely overtaken in a marked lane to the left of the vehicle being overtaken;"
+    "text": "the vehicle which is to overtake and the vehicle which is to be overtaken are both driving on a multi-lane road and the vehicle ahead can be safely overtaken in a marked lane to the left of the vehicle being overtaken;",
+    "plain": "You may overtake from the left on a road with several lanes, if there is a safe marked lane on the left."
    },
    {
     "id": "14(2)(b)",
     "page": 22,
-    "text": "the vehicle to be overtaken is either turning right or making a ‘U’ turn from the centre of the road and is giving a signal to turn and it would be safe to overtake it from the left; or"
+    "text": "the vehicle to be overtaken is either turning right or making a ‘U’ turn from the centre of the road and is giving a signal to turn and it would be safe to overtake it from the left; or",
+    "plain": "You may overtake from the left when the vehicle ahead is signalling and turning right or making a U-turn."
    },
    {
     "id": "14(2)(c)",
     "page": 22,
-    "text": "the vehicle to be overtaken is stationary and it is safe to pass it from the left."
+    "text": "the vehicle to be overtaken is stationary and it is safe to pass it from the left.",
+    "plain": "You may pass a stopped vehicle from the left if it is safe."
    },
    {
     "id": "14(3)",
     "page": 22,
-    "text": "No vehicle shall be overtaken if such overtaking is likely to impede the oncoming traffic."
+    "text": "No vehicle shall be overtaken if such overtaking is likely to impede the oncoming traffic.",
+    "plain": "Don't overtake if it would get in the way of oncoming traffic."
    },
    {
     "id": "14(4)",
     "page": 22,
-    "text": "While overtaking, the vehicle shall be driven at a speed higher than that of the vehicle to be overtaken, but the speed shall not exceed maximum speed limit specified by or under the Act or the rules made thereunder."
+    "text": "While overtaking, the vehicle shall be driven at a speed higher than that of the vehicle to be overtaken, but the speed shall not exceed maximum speed limit specified by or under the Act or the rules made thereunder.",
+    "plain": "While overtaking, go faster than the other vehicle but never above the speed limit."
    },
    {
     "id": "14(5)",
@@ -816,62 +944,74 @@
    {
     "id": "14(5)(a)",
     "page": 22,
-    "text": "if the traffic situation is not clear;"
+    "text": "if the traffic situation is not clear;",
+    "plain": "Don't overtake when you can't tell what the traffic is doing."
    },
    {
     "id": "14(5)(b)",
     "page": 22,
-    "text": "if prohibited by any mandatory traffic signs;"
+    "text": "if prohibited by any mandatory traffic signs;",
+    "plain": "Don't overtake where a No Overtaking sign bans it."
    },
    {
     "id": "14(5)(c)",
     "page": 22,
-    "text": "by crossing the continuous single or double solid longitudinal lane marking dividing the road;"
+    "text": "by crossing the continuous single or double solid longitudinal lane marking dividing the road;",
+    "plain": "Don't overtake by crossing a solid line in the middle of the road."
    },
    {
     "id": "14(5)(d)",
     "page": 22,
-    "text": "on a bend or corner or at any obstruction of any kind resulting in the road ahead not being clearly visible;"
+    "text": "on a bend or corner or at any obstruction of any kind resulting in the road ahead not being clearly visible;",
+    "plain": "Don't overtake on a bend, curve, corner or anywhere you can't see the road ahead."
    },
    {
     "id": "14(5)(e)",
     "page": 22,
-    "text": "at junctions, intersections and pedestrian crossings;"
+    "text": "at junctions, intersections and pedestrian crossings;",
+    "plain": "Don't overtake at junctions or zebra crossings."
    },
    {
     "id": "14(5)(f)",
     "page": 22,
-    "text": "at a transit location where the road narrows or where lanes on the carriage way are reduced in width;"
+    "text": "at a transit location where the road narrows or where lanes on the carriage way are reduced in width;",
+    "plain": "Don't overtake where the road or its lanes get narrower."
    },
    {
     "id": "14(5)(g)",
     "page": 22,
-    "text": "on a narrow culvert; or"
+    "text": "on a narrow culvert; or",
+    "plain": "Don't overtake on a narrow bridge or culvert."
    },
    {
     "id": "14(5)(h)",
     "page": 22,
-    "text": "on a road where ‘School Zone’ or ‘Hospital Zone’ or ‘Construction Zone’ is indicated by road signs."
+    "text": "on a road where ‘School Zone’ or ‘Hospital Zone’ or ‘Construction Zone’ is indicated by road signs.",
+    "plain": "Don't overtake near a school, hospital or road work marked by signs."
    },
    {
     "id": "14(6)",
     "page": 22,
-    "text": "The driver shall use the direction indicators to show his intention to overtake and, after manoeuvring the overtaking, return to the left side of the road as quickly as possible."
+    "text": "The driver shall use the direction indicators to show his intention to overtake and, after manoeuvring the overtaking, return to the left side of the road as quickly as possible.",
+    "plain": "Use your indicator to overtake, then go back to the left side quickly."
    },
    {
     "id": "14(7)",
     "page": 22,
-    "text": "No driver shall give a right turn indicator to signal permission to the following vehicle to overtake him."
+    "text": "No driver shall give a right turn indicator to signal permission to the following vehicle to overtake him.",
+    "plain": "Don't use your right indicator to tell the driver behind to overtake."
    },
    {
     "id": "14(8)",
     "page": 22,
-    "text": "Outside built up areas, the driver shall signal his intention to overtake the vehicle ahead of him by blowing the horn for a very short duration or by headlight flasher signal and may overtake the vehicle after getting a signal for overtaking from the driver in front or if the way ahead is clear."
+    "text": "Outside built up areas, the driver shall signal his intention to overtake the vehicle ahead of him by blowing the horn for a very short duration or by headlight flasher signal and may overtake the vehicle after getting a signal for overtaking from the driver in front or if the way ahead is clear.",
+    "plain": "Outside towns, give a short horn or flash your headlights before overtaking, and pass when the driver ahead signals or the way is clear."
    },
    {
     "id": "14(9)",
     "page": 22,
-    "text": "If a vehicle is overtaking another vehicle, the driver of the vehicle being overtaken shall not increase its speed or impede the overtaking vehicle’s safe return to the left lane."
+    "text": "If a vehicle is overtaking another vehicle, the driver of the vehicle being overtaken shall not increase its speed or impede the overtaking vehicle’s safe return to the left lane.",
+    "plain": "When someone is overtaking you, don't speed up or block them. Let the vehicle pass."
    }
   ]
  },
@@ -883,17 +1023,20 @@
    {
     "id": "15(1)",
     "page": 22,
-    "text": "A motor vehicle entering a national highway or a state highway or a major district road shall give way to traffic on the highway or the major district road, as the case may be."
+    "text": "A motor vehicle entering a national highway or a state highway or a major district road shall give way to traffic on the highway or the major district road, as the case may be.",
+    "plain": "When joining a highway or main district road from a side road, let the traffic on the highway go first."
    },
    {
     "id": "15(2)",
     "page": 22,
-    "text": "At an intersection of two roads of same category, the driver of the motor vehicle on the right shall have the right of way."
+    "text": "At an intersection of two roads of same category, the driver of the motor vehicle on the right shall have the right of way.",
+    "plain": "Where two roads of the same type meet, the driver on the right goes first."
    },
    {
     "id": "15(3)",
     "page": 22,
-    "text": "Wherever applicable, the driver shall use the acceleration for merging lane to build up speed of the vehicle before merging it in the traffic on the highway or on the major district road."
+    "text": "Wherever applicable, the driver shall use the acceleration for merging lane to build up speed of the vehicle before merging it in the traffic on the highway or on the major district road.",
+    "plain": "Use the merging lane to pick up speed before joining a highway."
    },
    {
     "id": "15(4)",
@@ -902,12 +1045,14 @@
     "amended": {
      "notification": "G.S.R. 38(E)",
      "date": "2024-01-15"
-    }
+    },
+    "plain": "Before joining traffic, check your mirrors and signal."
    },
    {
     "id": "15(5)",
     "page": 22,
-    "text": "The driver shall not attempt to overtake a vehicle or vehicles ahead of him unless he has stayed long enough in the left-hand lane or the lane in which he had been driving."
+    "text": "The driver shall not attempt to overtake a vehicle or vehicles ahead of him unless he has stayed long enough in the left-hand lane or the lane in which he had been driving.",
+    "plain": "After joining, stay in your lane for a while before you overtake anyone."
    }
   ]
  },
@@ -919,12 +1064,14 @@
    {
     "id": "16(1)",
     "page": 22,
-    "text": "A driver shall drive only at a speed which allows him control of the vehicle at all times, taking into account the driving conditions, including to the condition of the vehicle and its load, the road, other traffic, visibility and weather."
+    "text": "A driver shall drive only at a speed which allows him control of the vehicle at all times, taking into account the driving conditions, including to the condition of the vehicle and its load, the road, other traffic, visibility and weather.",
+    "plain": "Drive at a speed that keeps you in control, given the road, traffic, load and weather."
    },
    {
     "id": "16(2)",
     "page": 22,
-    "text": "The vehicle shall, during fog, rainfall, snowfall, storm or desert winds, be driven at a lower speed to enable the driver to stop the vehicle within the range of forward vision."
+    "text": "The vehicle shall, during fog, rainfall, snowfall, storm or desert winds, be driven at a lower speed to enable the driver to stop the vehicle within the range of forward vision.",
+    "plain": "In fog, rain, snow or a storm, drive slower, so that you can stop within the distance you can see."
    },
    {
     "id": "16(3)",
@@ -934,22 +1081,26 @@
    {
     "id": "16(3)(i)",
     "page": 23,
-    "text": "at a speed exceeding or less than the maximum or minimum speed limit specified on the signages; and"
+    "text": "at a speed exceeding or less than the maximum or minimum speed limit specified on the signages; and",
+    "plain": "Don't go above the maximum or below the minimum speed on the signs."
    },
    {
     "id": "16(3)(ii)",
     "page": 23,
-    "text": "at a speed exceeding the maximum speed limit notified by the competent authority or authorities for that class of vehicles and for the class of roads on which it is for the time being driven."
+    "text": "at a speed exceeding the maximum speed limit notified by the competent authority or authorities for that class of vehicles and for the class of roads on which it is for the time being driven.",
+    "plain": "Don't go above the speed limit set by the authorities for your type of vehicle and road."
    },
    {
     "id": "16(4)",
     "page": 23,
-    "text": "No driver shall, without good and sufficient reason, drive so slowly as to impede the normal traffic flow."
+    "text": "No driver shall, without good and sufficient reason, drive so slowly as to impede the normal traffic flow.",
+    "plain": "Don't drive so slowly, without good reason, that you hold up traffic."
    },
    {
     "id": "16(5)",
     "page": 23,
-    "text": "No driver shall drive at a speed exceeding twenty-five kilometre per hour or such lower speed as may be specified on the road signage while passing by a construction site or a school or a hospital, wherever indicated by signage, or on roads without footpaths and soft shoulders where pedestrians use a part of the carriageway to walk."
+    "text": "No driver shall drive at a speed exceeding twenty-five kilometre per hour or such lower speed as may be specified on the road signage while passing by a construction site or a school or a hospital, wherever indicated by signage, or on roads without footpaths and soft shoulders where pedestrians use a part of the carriageway to walk.",
+    "plain": "Keep to 25 km per hour or less near a signposted school, hospital or road work, and where people walk on a road that has no footpath."
    }
   ]
  },
@@ -961,17 +1112,20 @@
    {
     "id": "17(1)",
     "page": 23,
-    "text": "A driver driving behind another vehicle shall keep sufficient distance, commensurate with the traffic conditions, from the vehicle ahead, so as to be able to stop (pull up) safely if the vehicle ahead suddenly slows down or stops."
+    "text": "A driver driving behind another vehicle shall keep sufficient distance, commensurate with the traffic conditions, from the vehicle ahead, so as to be able to stop (pull up) safely if the vehicle ahead suddenly slows down or stops.",
+    "plain": "Keep enough gap from the vehicle in front to stop safely if it brakes suddenly. Don't tailgate."
    },
    {
     "id": "17(2)",
     "page": 23,
-    "text": "When being followed by another vehicle, not suddenly brake without a compelling reason."
+    "text": "When being followed by another vehicle, not suddenly brake without a compelling reason.",
+    "plain": "Don't brake suddenly without a strong reason when someone is behind you."
    },
    {
     "id": "17(3)",
     "page": 23,
-    "text": "The driver shall during rainfall, snow or storm orice on the road due to severe weather conditions and during other adverse weather conditions, further increase the distance from the vehicle ahead."
+    "text": "The driver shall during rainfall, snow or storm orice on the road due to severe weather conditions and during other adverse weather conditions, further increase the distance from the vehicle ahead.",
+    "plain": "In rain, snow, ice or storm, leave an even bigger gap from the vehicle in front, because it takes longer to stop."
    }
   ]
  },
@@ -983,17 +1137,20 @@
    {
     "id": "18(1)",
     "page": 23,
-    "text": "No driver of a motor vehicle shall drive the vehicle backwards (in the reverse direction) on a road or in a parking or any other public place: Provided that the driver shall while driving backwards ensure that the backward movement of the vehicle does not in any manner endanger the safety of, or cause undue inconvenience to, the other road users and that such reverse movement is for a distance and duration that may be reasonably necessary to turn around the vehicle."
+    "text": "No driver of a motor vehicle shall drive the vehicle backwards (in the reverse direction) on a road or in a parking or any other public place: Provided that the driver shall while driving backwards ensure that the backward movement of the vehicle does not in any manner endanger the safety of, or cause undue inconvenience to, the other road users and that such reverse movement is for a distance and duration that may be reasonably necessary to turn around the vehicle.",
+    "plain": "Don't drive in reverse, except for the short distance needed to turn around, and only if it is safe for others."
    },
    {
     "id": "18(2)",
     "page": 23,
-    "text": "No motor vehicle shall be driven on to a public road in the reverse direction."
+    "text": "No motor vehicle shall be driven on to a public road in the reverse direction.",
+    "plain": "Don't reverse out onto a public road."
    },
    {
     "id": "18(3)",
     "page": 23,
-    "text": "No motor vehicle shall be driven backwards into a road designated as “ONE WAY”."
+    "text": "No motor vehicle shall be driven backwards into a road designated as “ONE WAY”.",
+    "plain": "Don't reverse into a one way road."
    }
   ]
  },
@@ -1005,7 +1162,8 @@
    {
     "id": "19(1)",
     "page": 23,
-    "text": "Rail-borne vehicles shall have over-riding priority at all unmanned level crossings."
+    "text": "Rail-borne vehicles shall have over-riding priority at all unmanned level crossings.",
+    "plain": "Trains always go first at a railway crossing with no gatekeeper."
    },
    {
     "id": "19(2)",
@@ -1015,22 +1173,26 @@
    {
     "id": "19(2)(i)",
     "page": 23,
-    "text": "not park the vehicle within the barriers of a railway crossing;"
+    "text": "not park the vehicle within the barriers of a railway crossing;",
+    "plain": "Don't park between the gates of a railway crossing."
    },
    {
     "id": "19(2)(ii)",
     "page": 23,
-    "text": "not overtake within the barriers of a railway crossing; and"
+    "text": "not overtake within the barriers of a railway crossing; and",
+    "plain": "Don't overtake between the gates of a railway crossing."
    },
    {
     "id": "19(2)(iii)",
     "page": 23,
-    "text": "keep to the left of the roadway."
+    "text": "keep to the left of the roadway.",
+    "plain": "Keep left at a railway crossing."
    },
    {
     "id": "19(3)",
     "page": 23,
-    "text": "At a guarded railway crossing, no motor vehicle shall enter the crossing after the gates or barriers have been closed or have started to close or when the vehicular traffic is facing red light signal."
+    "text": "At a guarded railway crossing, no motor vehicle shall enter the crossing after the gates or barriers have been closed or have started to close or when the vehicular traffic is facing red light signal.",
+    "plain": "Don't enter a railway crossing once the gate is closed, has started coming down, or the light is red."
    },
    {
     "id": "19(4)",
@@ -1040,12 +1202,14 @@
    {
     "id": "19(4)(a)",
     "page": 23,
-    "text": "a motor vehicle shall enter the crossing only after ensuring that no rolling stock is in sight; and,"
+    "text": "a motor vehicle shall enter the crossing only after ensuring that no rolling stock is in sight; and,",
+    "plain": "At a railway crossing with no gate, cross only after making sure no train is in sight."
    },
    {
     "id": "19(4)(b)",
     "page": 23,
-    "text": "the driver of a bus, including a school bus, a goods vehicle, a tractor trolley carrying farm labour or goods and a vehicle carrying hazardous, flammable or dangerous materials, shall stop at the approach of the railway crossing and the driver of the vehicle shall cause the attendant or any other person in the vehicle to walk up to the level crossing to ensure that no rolling stock is approaching from either side, and the attendant or such other person shall guide the driver across such level crossing: Provided that where no such attendant or other person is available in the vehicle, the driver of the vehicle shall safely stop the vehicle on the roadside, a light from the vehicle and walk up to the crossing to see and ensure that no rolling stock is approaching from either side before starting to cross the level crossing."
+    "text": "the driver of a bus, including a school bus, a goods vehicle, a tractor trolley carrying farm labour or goods and a vehicle carrying hazardous, flammable or dangerous materials, shall stop at the approach of the railway crossing and the driver of the vehicle shall cause the attendant or any other person in the vehicle to walk up to the level crossing to ensure that no rolling stock is approaching from either side, and the attendant or such other person shall guide the driver across such level crossing: Provided that where no such attendant or other person is available in the vehicle, the driver of the vehicle shall safely stop the vehicle on the roadside, a light from the vehicle and walk up to the crossing to see and ensure that no rolling stock is approaching from either side before starting to cross the level crossing.",
+    "plain": "At a railway crossing with no gate, drivers of buses, goods vehicles and vehicles with dangerous goods must stop, and someone must walk ahead to check that no train is coming."
    }
   ]
  },
@@ -1057,17 +1221,20 @@
    {
     "id": "20(1)",
     "page": 23,
-    "text": "The driver shall switch on the dipped lights before entering a tunnel."
+    "text": "The driver shall switch on the dipped lights before entering a tunnel.",
+    "plain": "Switch on your low beam headlights before entering a tunnel."
    },
    {
     "id": "20(2)",
     "page": 23,
-    "text": "No driver shall overtake, make a U-Turn or drive backwards inside a tunnel."
+    "text": "No driver shall overtake, make a U-Turn or drive backwards inside a tunnel.",
+    "plain": "No overtaking, U-turns or reversing in a tunnel."
    },
    {
     "id": "20(3)",
     "page": 23,
-    "text": "No driver shall stop or park the vehicle within a tunnel unless absolutely unavoidable and, in such situation, switch on the hazard warning lights of the vehicle and also place reflective traffic warning triangles as specified in clause (c) of sub-rule (4) of rule 138 of the Central Motor Vehicles Rules, 1989, at a distance of twenty meters each from the vehicle in the front of, and behind, the vehicle."
+    "text": "No driver shall stop or park the vehicle within a tunnel unless absolutely unavoidable and, in such situation, switch on the hazard warning lights of the vehicle and also place reflective traffic warning triangles as specified in clause (c) of sub-rule (4) of rule 138 of the Central Motor Vehicles Rules, 1989, at a distance of twenty meters each from the vehicle in the front of, and behind, the vehicle.",
+    "plain": "Don't stop or park in a tunnel. If you have no choice, turn on hazard lights and put warning triangles twenty metres in front and behind."
    }
   ]
  },
@@ -1084,12 +1251,14 @@
    {
     "id": "21(1)(i)",
     "page": 24,
-    "text": "stop the vehicle on the left side of the road; and"
+    "text": "stop the vehicle on the left side of the road; and",
+    "plain": "On a narrow hill road, the vehicle going down must stop on the left."
    },
    {
     "id": "21(1)(ii)",
     "page": 24,
-    "text": "allow the vehicle proceeding uphill to pass first."
+    "text": "allow the vehicle proceeding uphill to pass first.",
+    "plain": "On a narrow hill road, the vehicle going up goes first."
    }
   ]
  },
@@ -1106,47 +1275,56 @@
    {
     "id": "22(1)(i)",
     "page": 24,
-    "text": "at a place where the road is narrow or the view is obstructed;"
+    "text": "at a place where the road is narrow or the view is obstructed;",
+    "plain": "Don't stop where the road is narrow or the view is blocked."
    },
    {
     "id": "22(1)(ii)",
     "page": 24,
-    "text": "near or on a sharp bend;"
+    "text": "near or on a sharp bend;",
+    "plain": "Don't stop on or near a sharp bend."
    },
    {
     "id": "22(1)(iii)",
     "page": 24,
-    "text": "in an acceleration or a deceleration lane;"
+    "text": "in an acceleration or a deceleration lane;",
+    "plain": "Don't stop in a lane meant for speeding up or slowing down on a highway."
    },
    {
     "id": "22(1)(iv)",
     "page": 24,
-    "text": "on, or five meters before, a pedestrian crossing;"
+    "text": "on, or five meters before, a pedestrian crossing;",
+    "plain": "Don't stop on a zebra crossing or within five metres before it."
    },
    {
     "id": "22(1)(v)",
     "page": 24,
-    "text": "on a level crossing;"
+    "text": "on a level crossing;",
+    "plain": "Don't stop on a railway crossing."
    },
    {
     "id": "22(1)(vi)",
     "page": 24,
-    "text": "five meters or less before a traffic light signal or “Give Way” sign or “STOP” sign or if a stationary vehicle is likely to obstruct these signs from the view of other road users;"
+    "text": "five meters or less before a traffic light signal or “Give Way” sign or “STOP” sign or if a stationary vehicle is likely to obstruct these signs from the view of other road users;",
+    "plain": "Don't stop within five metres of a traffic light, Give Way sign or STOP sign, or where you would hide it."
    },
    {
     "id": "22(1)(vii)",
     "page": 24,
-    "text": "at designated bus stands if the vehicle is other than a bus;"
+    "text": "at designated bus stands if the vehicle is other than a bus;",
+    "plain": "Don't stop at a bus stand unless you are driving a bus."
    },
    {
     "id": "22(1)(viii)",
     "page": 24,
-    "text": "on a yellow box marked on road; and"
+    "text": "on a yellow box marked on road; and",
+    "plain": "Don't stop on a yellow box painted on the road."
    },
    {
     "id": "22(1)(ix)",
     "page": 24,
-    "text": "where prohibited by a mandatory “No Stopping” sign."
+    "text": "where prohibited by a mandatory “No Stopping” sign.",
+    "plain": "Don't stop where there is a No Stopping sign."
    },
    {
     "id": "22(2)",
@@ -1156,97 +1334,116 @@
    {
     "id": "22(2)(a)",
     "page": 24,
-    "text": "at a place where stopping a vehicle is prohibited under sub-regulation (1);"
+    "text": "at a place where stopping a vehicle is prohibited under sub-regulation (1);",
+    "plain": "Don't park anywhere you are not allowed to stop."
    },
    {
     "id": "22(2)(b)",
     "page": 24,
-    "text": "on a main road or at a stretch of a road where the notified maximum speed limit is fifty kilometres per hour or more;"
+    "text": "on a main road or at a stretch of a road where the notified maximum speed limit is fifty kilometres per hour or more;",
+    "plain": "Don't park on a main road or on a stretch with a speed limit of 50 km per hour or more."
    },
    {
     "id": "22(2)(c)",
     "page": 24,
-    "text": "on a footpath, cycle track and pedestrian crossing;"
+    "text": "on a footpath, cycle track and pedestrian crossing;",
+    "plain": "Don't park on a footpath, cycle track or zebra crossing."
    },
    {
     "id": "22(2)(d)",
     "page": 24,
-    "text": "before or after an intersection or a junction up to a distance of fifty meters from the edge of the intersection or junction;"
+    "text": "before or after an intersection or a junction up to a distance of fifty meters from the edge of the intersection or junction;",
+    "plain": "Don't park within fifty metres of a junction."
    },
    {
     "id": "22(2)(e)",
     "page": 24,
-    "text": "where it would block access to designated parking spaces;"
+    "text": "where it would block access to designated parking spaces;",
+    "plain": "Don't park where you block the way to parking spaces."
    },
    {
     "id": "22(2)(f)",
     "page": 24,
-    "text": "near a bus stop, at the entrance to an educational institution or a hospital or if it is likely to block a traffic sign or a fire hydrant;"
+    "text": "near a bus stop, at the entrance to an educational institution or a hospital or if it is likely to block a traffic sign or a fire hydrant;",
+    "plain": "Don't park near a bus stop, at the entrance of a school, college or hospital, or where you block a traffic sign or fire hydrant."
    },
    {
     "id": "22(2)(g)",
     "page": 24,
-    "text": "in a tunnel;"
+    "text": "in a tunnel;",
+    "plain": "Don't park in a tunnel."
    },
    {
     "id": "22(2)(h)",
     "page": 24,
-    "text": "in a bus lane;"
+    "text": "in a bus lane;",
+    "plain": "Don't park in a bus lane."
    },
    {
     "id": "22(2)(i)",
     "page": 24,
-    "text": "in front of the entrance or exit of a property;"
+    "text": "in front of the entrance or exit of a property;",
+    "plain": "Don't park in front of someone's gate, driveway, entrance or exit."
    },
    {
     "id": "22(2)(j)",
     "page": 24,
-    "text": "where there is a continuous yellow line installed or painted on the carriageway on the kerb side;"
+    "text": "where there is a continuous yellow line installed or painted on the carriageway on the kerb side;",
+    "plain": "Don't park beside a continuous yellow line at the edge of the road."
    },
    {
     "id": "22(2)(k)",
     "page": 24,
-    "text": "away from the edge of the footpath;"
+    "text": "away from the edge of the footpath;",
+    "plain": "Don't park away from the edge of the footpath. Park close to the kerb."
    },
    {
     "id": "22(2)(l)",
     "page": 24,
-    "text": "opposite another parked vehicle;"
+    "text": "opposite another parked vehicle;",
+    "plain": "Don't park opposite another parked vehicle."
    },
    {
     "id": "22(2)(m)",
     "page": 24,
-    "text": "if it is likely obstruct any other vehicle or cause inconvenience to any person;"
+    "text": "if it is likely obstruct any other vehicle or cause inconvenience to any person;",
+    "plain": "Don't park where you block another vehicle or trouble people."
    },
    {
     "id": "22(2)(n)",
     "page": 24,
-    "text": "alongside another parked vehicle;"
+    "text": "alongside another parked vehicle;",
+    "plain": "Don't double park, that is, beside another parked vehicle."
    },
    {
     "id": "22(2)(o)",
     "page": 24,
-    "text": "beyond the specified duration at a place where parking is permitted for a specified duration only;"
+    "text": "beyond the specified duration at a place where parking is permitted for a specified duration only;",
+    "plain": "Don't park for longer than the time allowed at that spot."
    },
    {
     "id": "22(2)(p)",
     "page": 24,
-    "text": "in a place where parking is permitted for a specified category or categories of vehicles and the vehicle does not belong to the specified category;"
+    "text": "in a place where parking is permitted for a specified category or categories of vehicles and the vehicle does not belong to the specified category;",
+    "plain": "Don't park in a space meant for another type of vehicle."
    },
    {
     "id": "22(2)(q)",
     "page": 24,
-    "text": "by a driver who is not differently abled in a parking space reserved for vehicles driven by differently abled drivers;"
+    "text": "by a driver who is not differently abled in a parking space reserved for vehicles driven by differently abled drivers;",
+    "plain": "Don't use a parking space reserved for disabled drivers unless you are one."
    },
    {
     "id": "22(2)(r)",
     "page": 24,
-    "text": "in a manner other than that specified in the parking bays in a designated parking lot or in such a manner as to occupy excessive space; and"
+    "text": "in a manner other than that specified in the parking bays in a designated parking lot or in such a manner as to occupy excessive space; and",
+    "plain": "Park inside the marked bay and don't take up extra space."
    },
    {
     "id": "22(2)(s)",
     "page": 24,
-    "text": "where parking is prohibited by a “No Parking” sign."
+    "text": "where parking is prohibited by a “No Parking” sign.",
+    "plain": "Don't park where there is a No Parking sign."
    }
   ]
  },
@@ -1258,17 +1455,20 @@
    {
     "id": "23(1)",
     "page": 24,
-    "text": "Unnecessary use of horn is prohibited."
+    "text": "Unnecessary use of horn is prohibited.",
+    "plain": "Don't honk without need."
    },
    {
     "id": "23(2)",
     "page": 24,
-    "text": "As far as may be, the horn shall be sounded only when the driver apprehends danger to himself or to any other road user."
+    "text": "As far as may be, the horn shall be sounded only when the driver apprehends danger to himself or to any other road user.",
+    "plain": "Use the horn only to warn of danger."
    },
    {
     "id": "23(3)",
     "page": 24,
-    "text": "The driver shall sound the horn when directed by the mandatory sign."
+    "text": "The driver shall sound the horn when directed by the mandatory sign.",
+    "plain": "Sound the horn where a sign tells you to."
    },
    {
     "id": "23(4)",
@@ -1278,22 +1478,26 @@
    {
     "id": "23(4)(a)",
     "page": 24,
-    "text": "sound the horn continuously or repeatedly or for a duration longer than necessary or in a residential areas or in a silence zone indicated by a mandatory sign;"
+    "text": "sound the horn continuously or repeatedly or for a duration longer than necessary or in a residential areas or in a silence zone indicated by a mandatory sign;",
+    "plain": "Don't keep honking, and don't honk in residential areas or silence zones, which are often near hospitals."
    },
    {
     "id": "23(4)(b)",
     "page": 24,
-    "text": "make use of a cut-out by which exhaust gases are released other than through the silencer;"
+    "text": "make use of a cut-out by which exhaust gases are released other than through the silencer;",
+    "plain": "Don't let exhaust out except through the silencer. Removing or bypassing the silencer is not allowed."
    },
    {
     "id": "23(4)(c)",
     "page": 25,
-    "text": "fit or use an air horn or a multi-toned horn giving a harsh, shrill, loud or alarming noise except as provided in sub-rule (3) of rule 119 of the Central Motor Vehicles Rules,1989; and"
+    "text": "fit or use an air horn or a multi-toned horn giving a harsh, shrill, loud or alarming noise except as provided in sub-rule (3) of rule 119 of the Central Motor Vehicles Rules,1989; and",
+    "plain": "Don't fit or use air horns, pressure horns, musical horns or other loud, shrill horns."
    },
    {
     "id": "23(4)(d)",
     "page": 25,
-    "text": "drive a vehicle which creates undue noise or causes an alarming sound when in motion."
+    "text": "drive a vehicle which creates undue noise or causes an alarming sound when in motion.",
+    "plain": "Don't drive a vehicle that makes too much noise."
    }
   ]
  },
@@ -1305,22 +1509,26 @@
    {
     "id": "24(1)",
     "page": 25,
-    "text": "A police officer in uniform or an authorised officer of the State Government, may stop a motor vehicle by giving a signal by means of technical device on the vehicle or a signalling disc or a red light for verifying the certificate of fitness of the vehicle or for collecting required information in respect of the vehicle or the driver or other occupants the vehicle, and the vehicle owner or driver shall comply with the instructions given by such officer."
+    "text": "A police officer in uniform or an authorised officer of the State Government, may stop a motor vehicle by giving a signal by means of technical device on the vehicle or a signalling disc or a red light for verifying the certificate of fitness of the vehicle or for collecting required information in respect of the vehicle or the driver or other occupants the vehicle, and the vehicle owner or driver shall comply with the instructions given by such officer.",
+    "plain": "Police officers in uniform and authorised officers may stop your vehicle to check it or ask for information, and you must cooperate."
    },
    {
     "id": "24(2)",
     "page": 25,
-    "text": "Every driver shall obey the directions given by mandatory signages, road markings and signalling devices operated by an authority competent to do so or by a police officer in uniform or by an authorised person for the time being on duty."
+    "text": "Every driver shall obey the directions given by mandatory signages, road markings and signalling devices operated by an authority competent to do so or by a police officer in uniform or by an authorised person for the time being on duty.",
+    "plain": "Obey road signs, road markings and signals."
    },
    {
     "id": "24(3)",
     "page": 25,
-    "text": "Notwithstanding any other rule for the time being in force or any order, road sign, marking or traffic light signal, and without prejudice to the duty of the driver to exercise due care and caution, the driver shall obey the signals or instructions of a police officer on duty in uniform in regard to movement of the vehicle."
+    "text": "Notwithstanding any other rule for the time being in force or any order, road sign, marking or traffic light signal, and without prejudice to the duty of the driver to exercise due care and caution, the driver shall obey the signals or instructions of a police officer on duty in uniform in regard to movement of the vehicle.",
+    "plain": "If a police officer's instruction differs from the traffic light, sign or marking, obey the police officer."
    },
    {
     "id": "24(4)",
     "page": 25,
-    "text": "The driver shall obey the verbal directions or signals of a police officer for the time being on duty with regard to movement of the vehicle, including the directions to stop or reverse the vehicle or to slow down or to turn back or to move in the specified direction or to keep in such line of traffic as may be specified by the said police officer."
+    "text": "The driver shall obey the verbal directions or signals of a police officer for the time being on duty with regard to movement of the vehicle, including the directions to stop or reverse the vehicle or to slow down or to turn back or to move in the specified direction or to keep in such line of traffic as may be specified by the said police officer.",
+    "plain": "Follow a police officer's spoken directions or signals, such as to stop, reverse, slow down or turn back."
    }
   ]
  },
@@ -1332,12 +1540,14 @@
    {
     "id": "25(1)",
     "page": 25,
-    "text": "While passing along formations such as funeral and other procession or a body of troops or police contingent on the march, or pack or saddle of animals or cattle, the driver shall reduce the speed of the vehicle, and pass by the formation slowly and cautiously, leaving adequate space between the formation and the vehicle."
+    "text": "While passing along formations such as funeral and other procession or a body of troops or police contingent on the march, or pack or saddle of animals or cattle, the driver shall reduce the speed of the vehicle, and pass by the formation slowly and cautiously, leaving adequate space between the formation and the vehicle.",
+    "plain": "Slow down and leave space when passing a procession, funeral, marching troops or a herd of animals."
    },
    {
     "id": "25(2)",
     "page": 25,
-    "text": "If the formation as described in sub-regulation (1) is crossing, or is about to cross, the road in front of the vehicle, the driver shall stop the vehicle and allow the formation to cross the road and not drive through the formation."
+    "text": "If the formation as described in sub-regulation (1) is crossing, or is about to cross, the road in front of the vehicle, the driver shall stop the vehicle and allow the formation to cross the road and not drive through the formation.",
+    "plain": "If a procession, funeral or herd is crossing the road, stop and let it cross."
    }
   ]
  },
@@ -1354,12 +1564,14 @@
    {
     "id": "26(i)",
     "page": 25,
-    "text": "offer goods or services of any kind on the road; or"
+    "text": "offer goods or services of any kind on the road; or",
+    "plain": "Don't sell goods or offer services on the road without permission."
    },
    {
     "id": "26(ii)",
     "page": 25,
-    "text": "display any advertisement on the vehicle."
+    "text": "display any advertisement on the vehicle.",
+    "plain": "Don't put advertisements on your vehicle without permission."
    }
   ]
  },
@@ -1371,12 +1583,14 @@
    {
     "id": "27(1)",
     "page": 25,
-    "text": "The driver of a vehicle designated by the State Government for emergency services under sub-rule (4) of rule 108 of the Central Motor Vehicles Rules, 1989 including a vehicle used as ambulance or for fire-fighting or for salvage purposes or a police vehicle, shall operate the multi-toned horn (siren) and the multi-coloured light with flasher only when the vehicle is responding to an emergency call or an alarm."
+    "text": "The driver of a vehicle designated by the State Government for emergency services under sub-rule (4) of rule 108 of the Central Motor Vehicles Rules, 1989 including a vehicle used as ambulance or for fire-fighting or for salvage purposes or a police vehicle, shall operate the multi-toned horn (siren) and the multi-coloured light with flasher only when the vehicle is responding to an emergency call or an alarm.",
+    "plain": "Ambulances, fire engines and police vehicles may use the siren and flashing lights only during an emergency."
    },
    {
     "id": "27(2)",
     "page": 25,
-    "text": "An emergency vehicle, while its multi-toned hornand the flasher is on, shall have the right of way over all the other vehicles."
+    "text": "An emergency vehicle, while its multi-toned hornand the flasher is on, shall have the right of way over all the other vehicles.",
+    "plain": "An emergency vehicle with its siren and flashing lights on goes first, before everyone else."
    },
    {
     "id": "27(3)",
@@ -1386,22 +1600,26 @@
    {
     "id": "27(3)(i)",
     "page": 25,
-    "text": "cross a red traffic light;"
+    "text": "cross a red traffic light;",
+    "plain": "In a real emergency, an ambulance, fire engine or police vehicle may carefully jump a red light."
    },
    {
     "id": "27(3)(ii)",
     "page": 25,
-    "text": "exceed the specified speed limit;"
+    "text": "exceed the specified speed limit;",
+    "plain": "In a real emergency, an ambulance, fire engine or police vehicle may go over the speed limit."
    },
    {
     "id": "27(3)(iii)",
     "page": 25,
-    "text": "drive on a highway hard shoulder; and"
+    "text": "drive on a highway hard shoulder; and",
+    "plain": "In a real emergency, an ambulance, fire engine or police vehicle may drive on the hard shoulder."
    },
    {
     "id": "27(3)(iv)",
     "page": 25,
-    "text": "drive in either direction on a “NO ENTRY” or a “One Way” street."
+    "text": "drive in either direction on a “NO ENTRY” or a “One Way” street.",
+    "plain": "In a real emergency, an ambulance, fire engine or police vehicle may go the wrong way on a one way or No Entry street."
    },
    {
     "id": "27(4)",
@@ -1411,22 +1629,26 @@
    {
     "id": "27(4)(v)",
     "page": 25,
-    "text": "first, a fire service vehicle;"
+    "text": "first, a fire service vehicle;",
+    "plain": "When emergency vehicles meet, the fire engine goes first."
    },
    {
     "id": "27(4)(vi)",
     "page": 25,
-    "text": "second, an ambulance;"
+    "text": "second, an ambulance;",
+    "plain": "When emergency vehicles meet, the ambulance goes second, after the fire engine."
    },
    {
     "id": "27(4)(vii)",
     "page": 25,
-    "text": "third, a police service vehicle; and"
+    "text": "third, a police service vehicle; and",
+    "plain": "When emergency vehicles meet, the police vehicle goes third."
    },
    {
     "id": "27(4)(viii)",
     "page": 26,
-    "text": "fourth, any other vehicle designated by the State Government as an emergency management vehicle such as for maintenance of essential public services like water and power supply or public transport."
+    "text": "fourth, any other vehicle designated by the State Government as an emergency management vehicle such as for maintenance of essential public services like water and power supply or public transport.",
+    "plain": "When emergency vehicles meet, other emergency vehicles, such as for water or power supply, go fourth."
    },
    {
     "id": "27(5)",
@@ -1436,22 +1658,26 @@
    {
     "id": "27(5)(a)",
     "page": 26,
-    "text": "yield the right of way to the emergency vehicle, by driving to the left as close as practicable to the kerb or edge of the roadway in the shortest possible time;"
+    "text": "yield the right of way to the emergency vehicle, by driving to the left as close as practicable to the kerb or edge of the roadway in the shortest possible time;",
+    "plain": "When an ambulance or other emergency vehicle comes with its siren on, move to the left edge of the road quickly and let it pass."
    },
    {
     "id": "27(5)(b)",
     "page": 26,
-    "text": "stop, if required, and remain stationary in that position until the emergency vehicle has passed."
+    "text": "stop, if required, and remain stationary in that position until the emergency vehicle has passed.",
+    "plain": "If needed, stop and stay still until the ambulance or other emergency vehicle has gone past."
    },
    {
     "id": "27(6)",
     "page": 26,
-    "text": "The driver shall, unless otherwise directed by the crew of the emergency vehicle, maintain a distance of at least fifty meters from the emergency vehicle on which multi-toned hornor flasher lights or both are operating."
+    "text": "The driver shall, unless otherwise directed by the crew of the emergency vehicle, maintain a distance of at least fifty meters from the emergency vehicle on which multi-toned hornor flasher lights or both are operating.",
+    "plain": "Stay at least fifty metres away from an ambulance, fire engine or other emergency vehicle with its siren or lights on."
    },
    {
     "id": "27(7)",
     "page": 26,
-    "text": "A road maintenance or public utility maintenance vehicle may be parked on the roadway, if necessary, after switching on the hazard warning lights and placing a warning device with necessary information at least fifty meters behind the parked vehicle, and take all other precautions to ensure safety of other road users."
+    "text": "A road maintenance or public utility maintenance vehicle may be parked on the roadway, if necessary, after switching on the hazard warning lights and placing a warning device with necessary information at least fifty meters behind the parked vehicle, and take all other precautions to ensure safety of other road users.",
+    "plain": "Road repair vehicles may park on the road with hazard lights on and a warning sign fifty metres behind."
    }
   ]
  },
@@ -1468,17 +1694,20 @@
    {
     "id": "28(i)",
     "page": 26,
-    "text": "the hazard warning lights of the vehicle shall be switched on immediately;"
+    "text": "the hazard warning lights of the vehicle shall be switched on immediately;",
+    "plain": "If your vehicle breaks down, turn on the hazard lights at once."
    },
    {
     "id": "28(ii)",
     "page": 26,
-    "text": "on highways and major roads with fast speed, reflective traffic warning triangles shall be placed at a distance of fifty meters behind the broken-down vehicle; and"
+    "text": "on highways and major roads with fast speed, reflective traffic warning triangles shall be placed at a distance of fifty meters behind the broken-down vehicle; and",
+    "plain": "If your vehicle breaks down on a highway or fast road, put warning triangles fifty metres behind it."
    },
    {
     "id": "28(iii)",
     "page": 26,
-    "text": "if there is a bend on the road where the vehicle is parked, reflective traffic warning triangles shall be placed before the bend."
+    "text": "if there is a bend on the road where the vehicle is parked, reflective traffic warning triangles shall be placed before the bend.",
+    "plain": "If your vehicle breaks down near a bend, put the warning triangle before the bend."
    }
   ]
  },
@@ -1490,7 +1719,8 @@
    {
     "id": "29(1)",
     "page": 26,
-    "text": "The driver shall maintain absolute cool in case of an accident and do nothing that may harm the other driver or vehicle involved in the accident or any other person."
+    "text": "The driver shall maintain absolute cool in case of an accident and do nothing that may harm the other driver or vehicle involved in the accident or any other person.",
+    "plain": "Stay calm after an accident and don't harm anyone."
    },
    {
     "id": "29(2)",
@@ -1500,27 +1730,32 @@
    {
     "id": "29(2)(i)",
     "page": 26,
-    "text": "the driver or drivers, as the case may be, involved in the accident shall alight from the vehicle and take pictures of the vehicles, the occupants of the vehicles, any pedestrian or any other person or vehicle, whether motor vehicle or otherwise, and the accident scene, if possible;"
+    "text": "the driver or drivers, as the case may be, involved in the accident shall alight from the vehicle and take pictures of the vehicles, the occupants of the vehicles, any pedestrian or any other person or vehicle, whether motor vehicle or otherwise, and the accident scene, if possible;",
+    "plain": "After a minor accident, get out and take photos of the vehicles, people and scene."
    },
    {
     "id": "29(2)(ii)",
     "page": 26,
-    "text": "the drivers shall pull the vehicles out of the road immediately so that the vehicles are clear of on coming traffic;"
+    "text": "the drivers shall pull the vehicles out of the road immediately so that the vehicles are clear of on coming traffic;",
+    "plain": "After a minor accident, move the vehicles off the road at once."
    },
    {
     "id": "29(2)(iii)",
     "page": 26,
-    "text": "the driver or drivers shall place reflective traffic warning triangles near or around the vehicles to alert other drivers, and turn on hazard warning lights;"
+    "text": "the driver or drivers shall place reflective traffic warning triangles near or around the vehicles to alert other drivers, and turn on hazard warning lights;",
+    "plain": "After a minor accident, put out warning triangles and turn on hazard lights."
    },
    {
     "id": "29(2)(iv)",
     "page": 26,
-    "text": "the driver or the riders shall immediately call the police or ambulance or nearest hospital if anyone has been hurt;"
+    "text": "the driver or the riders shall immediately call the police or ambulance or nearest hospital if anyone has been hurt;",
+    "plain": "If anyone is hurt in a minor accident, call the police, an ambulance or the nearest hospital at once."
    },
    {
     "id": "29(2)(v)",
     "page": 26,
-    "text": "The driver shall not leave the scene of an accident, even if it was a minor accident, until everything has been resolved to everyone's satisfaction."
+    "text": "The driver shall not leave the scene of an accident, even if it was a minor accident, until everything has been resolved to everyone's satisfaction.",
+    "plain": "Don't leave the scene, even after a minor accident, until everything is settled with everyone."
    },
    {
     "id": "29(3)",
@@ -1530,37 +1765,44 @@
    {
     "id": "29(3)(a)",
     "page": 26,
-    "text": "every person involved in the accident shall check himself and other occupants of the vehicle or vehicles involved in the accident to see if anyone has been injured;"
+    "text": "every person involved in the accident shall check himself and other occupants of the vehicle or vehicles involved in the accident to see if anyone has been injured;",
+    "plain": "After a major accident, check yourself and the others for injuries."
    },
    {
     "id": "29(3)(b)",
     "page": 26,
-    "text": "if someone has been hurt, medical assistance and police shall be called immediately;"
+    "text": "if someone has been hurt, medical assistance and police shall be called immediately;",
+    "plain": "If someone is injured in an accident, call for medical help and the police at once."
    },
    {
     "id": "29(3)(c)",
     "page": 26,
-    "text": "once the condition of the driver and the passengers or riders has stabilised, the persons involved in the accident shall try to take pictures of the persons and vehicles involved in the accident, including the registration plates of the vehicles and the accident scene;"
+    "text": "once the condition of the driver and the passengers or riders has stabilised, the persons involved in the accident shall try to take pictures of the persons and vehicles involved in the accident, including the registration plates of the vehicles and the accident scene;",
+    "plain": "After a major accident, once people are stable, take photos of the vehicles, number plates and scene."
    },
    {
     "id": "29(3)(d)",
     "page": 26,
-    "text": "the driver or drivers involved in the accident shall move the vehicles vehicle off to the side of the road, if possible, at the earliest;"
+    "text": "the driver or drivers involved in the accident shall move the vehicles vehicle off to the side of the road, if possible, at the earliest;",
+    "plain": "After a major accident, move the vehicles to the side of the road if you can."
    },
    {
     "id": "29(3)(e)",
     "page": 26,
-    "text": "if it is not possible to move the vehicle or vehicles, the driver or drivers involved in the accident shall remain in the area of the incident until the police arrives unless the same is not possible due to injuries sustained in the accident;"
+    "text": "if it is not possible to move the vehicle or vehicles, the driver or drivers involved in the accident shall remain in the area of the incident until the police arrives unless the same is not possible due to injuries sustained in the accident;",
+    "plain": "If the vehicles can't be moved, stay there until the police come, unless you are too badly hurt."
    },
    {
     "id": "29(3)(f)",
     "page": 27,
-    "text": "the driver and the other occupants shall cooperate with the police authorities in the investigation of the accident;"
+    "text": "the driver and the other occupants shall cooperate with the police authorities in the investigation of the accident;",
+    "plain": "Cooperate with the police when they look into the accident."
    },
    {
     "id": "29(3)(g)",
     "page": 27,
-    "text": "if involved in an accident with another vehicle, the drivers shall exchange the following information with that driver: name, address, phone number, insurance company, policy number, driving license number and registration number of the vehicle."
+    "text": "if involved in an accident with another vehicle, the drivers shall exchange the following information with that driver: name, address, phone number, insurance company, policy number, driving license number and registration number of the vehicle.",
+    "plain": "After an accident, exchange names, addresses, phone numbers, insurance details, licence numbers and registration numbers with the other driver."
    },
    {
     "id": "29(4)",
@@ -1570,22 +1812,26 @@
    {
     "id": "29(4)(i)",
     "page": 27,
-    "text": "once the initial shock wears off and it is apparent that no one has been seriously hurt, tempers may flare and all persons involved in the accident shall refrain from losing temper or provoking any other person or persons;"
+    "text": "once the initial shock wears off and it is apparent that no one has been seriously hurt, tempers may flare and all persons involved in the accident shall refrain from losing temper or provoking any other person or persons;",
+    "plain": "After an accident, don't lose your temper or provoke anyone."
    },
    {
     "id": "29(4)(ii)",
     "page": 27,
-    "text": "the driver or any other occupant shall get the other driver's name, address, contact information and insurance details, and provide the same to him;"
+    "text": "the driver or any other occupant shall get the other driver's name, address, contact information and insurance details, and provide the same to him;",
+    "plain": "After an accident, take the other driver's name, address, contact and insurance details, and give yours."
    },
    {
     "id": "29(4)(iii)",
     "page": 27,
-    "text": "if an amicable settlement cannot be made, call the police immediately;"
+    "text": "if an amicable settlement cannot be made, call the police immediately;",
+    "plain": "If you can't settle it with the other driver, call the police."
    },
    {
     "id": "29(4)(iv)",
     "page": 27,
-    "text": "if police has been informed, all persons involved in the accident shall remain at the scene until the investigators arrive and permit them to leave."
+    "text": "if police has been informed, all persons involved in the accident shall remain at the scene until the investigators arrive and permit them to leave.",
+    "plain": "If the police have been called, everyone must stay until they come and let you go."
    }
   ]
  },
@@ -1597,27 +1843,32 @@
    {
     "id": "30(1)",
     "page": 27,
-    "text": "No two-wheeled motor vehicle shall be towed by another vehicle."
+    "text": "No two-wheeled motor vehicle shall be towed by another vehicle.",
+    "plain": "A two wheeler can't be towed by another vehicle."
    },
    {
     "id": "30(2)",
     "page": 27,
-    "text": "The maximum speed while towing a vehicle shall not exceed twenty-five kilometres per hour."
+    "text": "The maximum speed while towing a vehicle shall not exceed twenty-five kilometres per hour.",
+    "plain": "Don't go above 25 km per hour while towing."
    },
    {
     "id": "30(3)",
     "page": 27,
-    "text": "The distance between the towed vehicle and the towing vehicle shall not exceed five meters;"
+    "text": "The distance between the towed vehicle and the towing vehicle shall not exceed five meters;",
+    "plain": "The towed and towing vehicles must be no more than five metres apart, so the rope can be at most five metres."
    },
    {
     "id": "30(4)",
     "page": 27,
-    "text": "The tow ropes or chains shall be prominently visible to other by road users."
+    "text": "The tow ropes or chains shall be prominently visible to other by road users.",
+    "plain": "The tow rope or chain must be easy to see."
    },
    {
     "id": "30(5)",
     "page": 27,
-    "text": "A retro reflective “ON TOW” sign not less than ten centimetres in height and two centimetres in width with spacing of two centimetres between the letters on white background shall be displayed on the front of the towing vehicle and at the rear of the vehicle being towed and a driver shall not tow a vehicle at night, in darkness or in adverse weather conditions unless the hazard warning lights of both vehicles are switched on: Provided that if the hazard warning lights of the vehicle being towed are not functional, it shall not be towed unless the hazard warning lights of the towing vehicle are switched on."
+    "text": "A retro reflective “ON TOW” sign not less than ten centimetres in height and two centimetres in width with spacing of two centimetres between the letters on white background shall be displayed on the front of the towing vehicle and at the rear of the vehicle being towed and a driver shall not tow a vehicle at night, in darkness or in adverse weather conditions unless the hazard warning lights of both vehicles are switched on: Provided that if the hazard warning lights of the vehicle being towed are not functional, it shall not be towed unless the hazard warning lights of the towing vehicle are switched on.",
+    "plain": "Show an ON TOW sign on the front of the towing vehicle and the back of the towed one. At night or in bad weather, tow only with hazard lights on."
    }
   ]
  },
@@ -1629,12 +1880,14 @@
    {
     "id": "31(1)",
     "page": 27,
-    "text": "The driver shall use the specified lighting devices at nightfall, at night and at dawn and at other times when visibility is poor: Provided that the driver of a two-wheeled motor vehicle shall drive with dipped head lights switched on during the day time also."
+    "text": "The driver shall use the specified lighting devices at nightfall, at night and at dawn and at other times when visibility is poor: Provided that the driver of a two-wheeled motor vehicle shall drive with dipped head lights switched on during the day time also.",
+    "plain": "Use your lights at night, at dawn and dusk, and when it is hard to see. Two wheelers must keep the headlight on low beam in the daytime too."
    },
    {
     "id": "31(2)",
     "page": 27,
-    "text": "The lighting devices of a vehicle shall at all times be kept in good working condition and no lighting device shall be obscured by any object or dirt."
+    "text": "The lighting devices of a vehicle shall at all times be kept in good working condition and no lighting device shall be obscured by any object or dirt.",
+    "plain": "Keep all your lights working, clean and uncovered."
    },
    {
     "id": "31(3)",
@@ -1644,22 +1897,26 @@
    {
     "id": "31(3)(i)",
     "page": 27,
-    "text": "drive the vehicle with parking lights only, unless so directed by a police officer in uniform or any other authorised person; and"
+    "text": "drive the vehicle with parking lights only, unless so directed by a police officer in uniform or any other authorised person; and",
+    "plain": "Don't drive with only the parking lights on."
    },
    {
     "id": "31(3)(ii)",
     "page": 27,
-    "text": "use high beam inappropriately or for long duration or on well-lit roads."
+    "text": "use high beam inappropriately or for long duration or on well-lit roads.",
+    "plain": "Don't use high beam wrongly, for long, or on well-lit city roads."
    },
    {
     "id": "31(4)",
     "page": 27,
-    "text": "High beam shall be dipped in good time on the approach of an oncoming vehicle or when driving close behind another vehicle."
+    "text": "High beam shall be dipped in good time on the approach of an oncoming vehicle or when driving close behind another vehicle.",
+    "plain": "At night, switch from high beam to low beam when a vehicle comes towards you or you are close behind one, so that you don't dazzle the driver."
    },
    {
     "id": "31(5)",
     "page": 27,
-    "text": "The driver shall switch on the fog light headlamps only when visibility is considerably affected due to fog, dust, storm, rain or snow and only with dipped head lamps."
+    "text": "The driver shall switch on the fog light headlamps only when visibility is considerably affected due to fog, dust, storm, rain or snow and only with dipped head lamps.",
+    "plain": "Use fog lamps only when fog, dust, rain or snow makes it hard to see, and only along with low beam."
    }
   ]
  },
@@ -1671,17 +1928,20 @@
    {
     "id": "32(1)",
     "page": 27,
-    "text": "The driver of a tractor shall not carry, or allow any person to be carried, on the tractor."
+    "text": "The driver of a tractor shall not carry, or allow any person to be carried, on the tractor.",
+    "plain": "Don't carry anyone on a tractor. Only the driver may be on it."
    },
    {
     "id": "32(2)",
     "page": 27,
-    "text": "The number of persons in the driver's cabin of a goods carriage shall not be more than the number of persons specified in the certificate of registration of the vehicle."
+    "text": "The number of persons in the driver's cabin of a goods carriage shall not be more than the number of persons specified in the certificate of registration of the vehicle.",
+    "plain": "Don't have more people in the cabin of a goods vehicle than its registration certificate allows."
    },
    {
     "id": "32(3)",
     "page": 27,
-    "text": "No person shall be carried in a goods carriage for hire or reward."
+    "text": "No person shall be carried in a goods carriage for hire or reward.",
+    "plain": "Don't carry paying passengers in a goods vehicle."
    }
   ]
  },
@@ -1693,7 +1953,8 @@
    {
     "id": "33",
     "page": 27,
-    "text": "In urban areas, on roads having a maximum speed limit of forty kilometres per hour, wherever specifically permitted by road signs, motor cyclists may filter between three and four wheeled vehicles when the speed difference between the motor cyclists and the other vehicles does not exceed fifteen kilometres per hour."
+    "text": "In urban areas, on roads having a maximum speed limit of forty kilometres per hour, wherever specifically permitted by road signs, motor cyclists may filter between three and four wheeled vehicles when the speed difference between the motor cyclists and the other vehicles does not exceed fifteen kilometres per hour.",
+    "plain": "Motorcycles may ride between lanes of cars only in towns, where signs allow it, on roads with a limit of 40 km per hour, and with a speed difference of 15 km per hour or less."
    }
   ]
  },
@@ -1705,7 +1966,8 @@
    {
     "id": "34",
     "page": 28,
-    "text": "No driver of a public service vehicle shall carry, or allow any other person to carry, any explosive or highly inflammable or otherwise dangerous substance except the fuel and lubricants required for the vehicle."
+    "text": "No driver of a public service vehicle shall carry, or allow any other person to carry, any explosive or highly inflammable or otherwise dangerous substance except the fuel and lubricants required for the vehicle.",
+    "plain": "Drivers of buses, taxis and other public vehicles must not carry, or let passengers carry, explosives, petrol, gas cylinders or anything else dangerous."
    }
   ]
  },
@@ -1717,17 +1979,20 @@
    {
     "id": "35(1)",
     "page": 28,
-    "text": "The driver shall at all times ensure that loads, including load restraints and loading equipment, in the vehicle are stowed and restrained in such manner that these cannot slip, fall over, roll around, fall off the vehicle or produce avoidable noise, even in an emergency braking situation or if the vehicle swerves suddenly."
+    "text": "The driver shall at all times ensure that loads, including load restraints and loading equipment, in the vehicle are stowed and restrained in such manner that these cannot slip, fall over, roll around, fall off the vehicle or produce avoidable noise, even in an emergency braking situation or if the vehicle swerves suddenly.",
+    "plain": "Tie down your load so that it can't slip, fall or make noise, even in sudden braking."
    },
    {
     "id": "35(2)",
     "page": 28,
-    "text": "No driver shall drive in any public place a motor vehicle which is loaded in a manner which is likely to cause danger to any person."
+    "text": "No driver shall drive in any public place a motor vehicle which is loaded in a manner which is likely to cause danger to any person.",
+    "plain": "Don't drive a vehicle loaded in a way that could hurt someone."
    },
    {
     "id": "35(3)",
     "page": 28,
-    "text": "The load or any part thereof, or any other object in the vehicle shall not extend laterally beyond the sides of the body or to the front or to the rear, or exceed in height or weight the limits specified in the certificate of registration of the vehicle."
+    "text": "The load or any part thereof, or any other object in the vehicle shall not extend laterally beyond the sides of the body or to the front or to the rear, or exceed in height or weight the limits specified in the certificate of registration of the vehicle.",
+    "plain": "The load must not stick out from the sides, front or back of the vehicle, or be taller or heavier than its registration certificate allows. No overloading."
    }
   ]
  },
@@ -1739,22 +2004,26 @@
    {
     "id": "36(1)",
     "page": 28,
-    "text": "No vehicle shall be driven or parked on a public road without displaying registration plates as prescribed by the Act and the rules made thereunder."
+    "text": "No vehicle shall be driven or parked on a public road without displaying registration plates as prescribed by the Act and the rules made thereunder.",
+    "plain": "Don't drive or park on a public road without a number plate."
    },
    {
     "id": "36(2)",
     "page": 28,
-    "text": "The registration plates on the front and at the rear of the vehicle shall be clearly visible and legible and no object whatsoever or dirt shall obstruct clear view of the entire registration place."
+    "text": "The registration plates on the front and at the rear of the vehicle shall be clearly visible and legible and no object whatsoever or dirt shall obstruct clear view of the entire registration place.",
+    "plain": "Keep both number plates clean and easy to read. Nothing, not even dirt or mud, may cover them."
    },
    {
     "id": "36(3)",
     "page": 28,
-    "text": "No letter, word, figure, picture or symbol other than the registration number shall be displayed or inscribed or written on the registration plates."
+    "text": "No letter, word, figure, picture or symbol other than the registration number shall be displayed or inscribed or written on the registration plates.",
+    "plain": "Only the registration number may be on the number plate: no names, stickers, pictures or slogans."
    },
    {
     "id": "36(4)",
     "page": 28,
-    "text": "No load or other goods shall be placed on a motor vehicle in such manner as to fully or partly hide the registration plate."
+    "text": "No load or other goods shall be placed on a motor vehicle in such manner as to fully or partly hide the registration plate.",
+    "plain": "Don't let your luggage or load hide the number plate."
    }
   ]
  },
@@ -1770,12 +2039,14 @@
     "amended": {
      "notification": "G.S.R. 586(E)",
      "date": "2020-09-25"
-    }
+    },
+    "plain": "Don't use a phone in your hand while driving, for calls, texts or anything else. A phone is allowed only for maps, fixed on the dashboard, without distracting you."
    },
    {
     "id": "37(2)",
     "page": 28,
-    "text": "No trainer or supervisor shall use a mobile phone or other communication device while training or supervising a learner driver."
+    "text": "No trainer or supervisor shall use a mobile phone or other communication device while training or supervising a learner driver.",
+    "plain": "A driving instructor must not use a phone while teaching a learner."
    }
   ]
  },
@@ -1796,37 +2067,44 @@
    {
     "id": "38(1)(a)",
     "page": 28,
-    "text": "driving license;"
+    "text": "driving license;",
+    "plain": "Drivers of commercial (transport) vehicles must carry a driving licence, on paper or on the phone."
    },
    {
     "id": "38(1)(b)",
     "page": 28,
-    "text": "certificate of taxation;"
+    "text": "certificate of taxation;",
+    "plain": "Drivers of commercial (transport) vehicles must carry the tax certificate, on paper or on the phone."
    },
    {
     "id": "38(1)(c)",
     "page": 28,
-    "text": "certificate of registration;"
+    "text": "certificate of registration;",
+    "plain": "Drivers of commercial (transport) vehicles must carry the registration certificate (RC), on paper or on the phone."
    },
    {
     "id": "38(1)(d)",
     "page": 28,
-    "text": "certificate of insurance;"
+    "text": "certificate of insurance;",
+    "plain": "Drivers of commercial (transport) vehicles must carry the insurance certificate, on paper or on the phone."
    },
    {
     "id": "38(1)(e)",
     "page": 28,
-    "text": "fitness certificate; and"
+    "text": "fitness certificate; and",
+    "plain": "Drivers of commercial (transport) vehicles must carry the fitness certificate, on paper or on the phone."
    },
    {
     "id": "38(1)(f)",
     "page": 28,
-    "text": "pollution under control certificate."
+    "text": "pollution under control certificate.",
+    "plain": "Drivers of commercial (transport) vehicles must carry the pollution certificate (PUC), on paper or on the phone."
    },
    {
     "id": "38(2)",
     "page": 28,
-    "text": "The driver of a vehicle transporting hazardous or dangerous goods shall carry documents specified in rules 132 and 133 of the Central Motor Vehicles Rules, 1989."
+    "text": "The driver of a vehicle transporting hazardous or dangerous goods shall carry documents specified in rules 132 and 133 of the Central Motor Vehicles Rules, 1989.",
+    "plain": "Drivers carrying dangerous goods need the extra papers listed in the Central Motor Vehicles Rules."
    },
    {
     "id": "38(3)",
@@ -1840,17 +2118,20 @@
    {
     "id": "38(3)(a)",
     "page": 28,
-    "text": "the driving license and pollution under control certificate; and"
+    "text": "the driving license and pollution under control certificate; and",
+    "plain": "In a private car or bike, carry your driving licence and pollution certificate (PUC), on paper or on the phone."
    },
    {
     "id": "38(3)(b)",
     "page": 28,
-    "text": "certificate of registration and certificate of insurance or photocopies thereof."
+    "text": "certificate of registration and certificate of insurance or photocopies thereof.",
+    "plain": "In a private car or bike, carry the registration certificate (RC) and insurance, on paper or on the phone. Photocopies are fine."
    },
    {
     "id": "38(4)",
     "page": 28,
-    "text": "The driver shall, on demand by police officer in uniform or an officer of the Motor Vehicles Department or any other officer authorised by the State Government in this behalf, produce the documents for inspection: Provided that a driver may, if any of the documents has been submitted to or has been seized by any officer or authority under the Act or the rules made thereunder or any other law for the time being in force, produce, in lieu of the document, a receipt or other acknowledgement issued by such officer or authority in respect thereof: Provided further that where the original certificate of registration or the certificate of insurance specified in clause (b) of sub-regulation (3) is not available with the driver, the owner or driver shall produce such documents before the competent authority, which had directed their production, within fifteen days, if required by that authority."
+    "text": "The driver shall, on demand by police officer in uniform or an officer of the Motor Vehicles Department or any other officer authorised by the State Government in this behalf, produce the documents for inspection: Provided that a driver may, if any of the documents has been submitted to or has been seized by any officer or authority under the Act or the rules made thereunder or any other law for the time being in force, produce, in lieu of the document, a receipt or other acknowledgement issued by such officer or authority in respect thereof: Provided further that where the original certificate of registration or the certificate of insurance specified in clause (b) of sub-regulation (3) is not available with the driver, the owner or driver shall produce such documents before the competent authority, which had directed their production, within fifteen days, if required by that authority.",
+    "plain": "Show your papers when a police or transport officer asks. If your RC or insurance is not with you, you may be given fifteen days to show it."
    },
    {
     "id": "38(5)",
@@ -1859,7 +2140,8 @@
     "amended": {
      "notification": "G.S.R. 586(E)",
      "date": "2020-09-25"
-    }
+    },
+    "plain": "If your documents on the phone, such as in DigiLocker, are valid, the officer can't ask for the paper originals."
    }
   ]
  },
@@ -1871,17 +2153,20 @@
    {
     "id": "39(1)",
     "page": 28,
-    "text": "While approaching an uncontrolled pedestrian crossing, the driver shall slowdown, stop and give way to pedestrians, users of invalid carriages and wheelchairs."
+    "text": "While approaching an uncontrolled pedestrian crossing, the driver shall slowdown, stop and give way to pedestrians, users of invalid carriages and wheelchairs.",
+    "plain": "Where a pedestrian crossing has no signal, slow down, stop and let people cross."
    },
    {
     "id": "39(2)",
     "page": 29,
-    "text": "If traffic has come to a standstill, the driver shall not drive the vehicle on the pedestrian crossing if he is unlikely to be able to move further and thereby block the pedestrian crossing."
+    "text": "If traffic has come to a standstill, the driver shall not drive the vehicle on the pedestrian crossing if he is unlikely to be able to move further and thereby block the pedestrian crossing.",
+    "plain": "In a traffic jam, don't stop on the zebra crossing and block it."
    },
    {
     "id": "39(3)",
     "page": 29,
-    "text": "When any road is provided with a footpath or cycle track, no vehicle shall drive on such footpath or track, except on the directions of a police officer in uniform or where traffic signs permitting such movement have been displayed."
+    "text": "When any road is provided with a footpath or cycle track, no vehicle shall drive on such footpath or track, except on the directions of a police officer in uniform or where traffic signs permitting such movement have been displayed.",
+    "plain": "Don't drive on a footpath or cycle track, unless a police officer or a sign allows it."
    }
   ]
  },
@@ -1898,7 +2183,8 @@
    {
     "id": "40(a)",
     "page": 29,
-    "text": "road signs, markings and traffic control signals;"
+    "text": "road signs, markings and traffic control signals;",
+    "plain": "Every driver must know the road signs, markings and signals."
    },
    {
     "id": "40(b)",
@@ -2003,7 +2289,8 @@
    {
     "id": "40(d)",
     "page": 29,
-    "text": "provisions of the notification of the Government of India in the Ministry of Road Transport and Highways No. 25035/101/2014-RS, dated the 21st January, 2016 published in the Gazette of India, Extraordinary, Part-I, Section 1 relating to the protection of good samaritans."
+    "text": "provisions of the notification of the Government of India in the Ministry of Road Transport and Highways No. 25035/101/2014-RS, dated the 21st January, 2016 published in the Gazette of India, Extraordinary, Part-I, Section 1 relating to the protection of good samaritans.",
+    "plain": "Every driver must know the rules that protect good samaritans, the people who help accident victims."
    }
   ]
  }

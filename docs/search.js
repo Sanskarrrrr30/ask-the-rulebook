@@ -9,10 +9,11 @@ export function toPassages(regulations) {
     const byId = new Map(reg.clauses.map((c) => [c.id, c]));
     for (const clause of reg.clauses) {
       const parents = parentIds(clause.id).map((id) => byId.get(id)).filter(Boolean);
-      const isOnlyAnOpening = clause.text.endsWith(":");
+      const isOnlyAnOpening = /[:,]$/.test(clause.text);
       if (isOnlyAnOpening) continue;
       const opening = parents.map((p) => p.text).join(" ");
       passages.push({ id: clause.id, reg: reg.number, title: reg.title,
+        plain: clause.plain,
         text: `${reg.title}. ${opening} ${clause.text}`.replace(/\s+/g, " ") });
     }
   }
@@ -62,49 +63,36 @@ export function rank(scores) {
   return scores.map((_, i) => i).sort((a, b) => scores[b] - scores[a]);
 }
 
-/** Merge rankings by position (reciprocal rank fusion): scores on different scales never mix. */
-export function fuse(rankings, k = 60) {
-  const total = new Array(rankings[0].length).fill(0);
-  for (const r of rankings) r.forEach((doc, place) => { total[doc] += 1 / (k + place + 1); });
-  return total;
-}
-
 export const dot = (a, b) => a.reduce((sum, x, i) => sum + x * b[i], 0);
-
-/** Swap everyday words for the ones the rulebook uses: "bike" -> "motor cycle". */
-export function glossaryRewriter(glossary) {
-  const swaps = new Map();
-  for (const [everyday, legal] of Object.entries(glossary)) {
-    for (const phrase of everyday.split("|")) swaps.set(phrase, legal);
-  }
-  const longestFirst = [...swaps.keys()].sort((a, b) => b.length - a.length);
-  const anyPhrase = new RegExp(`\\b(${longestFirst.join("|")})(s?)\\b`, "gi");
-  return (question) => question.replace(anyPhrase, (_, phrase) => swaps.get(phrase.toLowerCase()));
-}
 
 // BGE models expect this in front of a question, but not in front of the passages.
 const QUESTION_PREFIX = "Represent this sentence for searching relevant passages: ";
 
-// Below this similarity the page says the rulebook has no answer.
-// Chosen on questions/tuning.json, never on questions/test.json.
-export const THRESHOLD = 0.695;
+// How much a keyword match adds to the meaning score, and the score below which the
+// page says the rulebook has no answer. Both were chosen on questions/tuning.json and
+// questions/first-test.json, never on questions/official.json.
+const KEYWORD_WEIGHT = 0.01;
+export const THRESHOLD = 0.74;
 
-/** Everything needed to answer a question. `vectors` holds one 384-number row per passage. */
-export function createRulebook({ regulations, glossary, topics, vectors, embed }) {
+/** Everything needed to answer a question.
+ *  `vectors` holds two rows per passage: one for the legal text, one for our plain words. */
+export function createRulebook({ regulations, topics, vectors, embed }) {
   const passages = toPassages(regulations);
-  const inRulebookWords = glossaryRewriter(glossary);
   const outside = topics.map((t) => ({ test: new RegExp(t.pattern, "i"), say: t.say }));
-  const size = vectors.length / passages.length;
+  const byKeyword = keywordIndex(passages.map((p) => ({ text: `${p.text} ${p.plain || ""}` })));
+  const size = vectors.length / passages.length / 2;
+  const row = (n) => vectors.subarray(n * size, (n + 1) * size);
 
   return {
     passages,
     async ask(question) {
-      const asked = inRulebookWords(question);
-      const vector = await embed(QUESTION_PREFIX + asked);
-      const scores = passages.map((_, i) => dot(vector, vectors.subarray(i * size, (i + 1) * size)));
+      const vector = await embed(QUESTION_PREFIX + question);
+      const keyword = byKeyword(question);
+      const scores = passages.map((_, i) =>
+        Math.max(dot(vector, row(2 * i)), dot(vector, row(2 * i + 1))) + KEYWORD_WEIGHT * keyword[i]);
       const best = rank(scores).slice(0, 10).map((i) => ({ ...passages[i], score: scores[i] }));
       const topic = outside.find((t) => t.test.test(question));
-      return { asked, best, found: !topic && best[0].score >= THRESHOLD, note: topic?.say };
+      return { best, found: !topic && best[0].score >= THRESHOLD, note: topic?.say };
     },
   };
 }

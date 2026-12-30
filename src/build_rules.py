@@ -2,6 +2,7 @@
 
 Input   data/source/gazette-2017-06-23-gsr-634e.pdf   (English text is on pages 15-29)
         data/amendments.json                          (G.S.R. 586(E) of 2020, G.S.R. 38(E) of 2024)
+        data/plain-words.txt                          (our own plain sentence for each clause)
 Output  docs/rules.json
 
     python src/build_rules.py
@@ -141,8 +142,17 @@ def amend(regs):
     return regs
 
 
+def add_plain_words(regs):
+    """Attach the hand-written plain sentence for each clause."""
+    clauses = {c["id"]: c for r in regs for c in r["clauses"]}
+    for line in (ROOT / "data/plain-words.txt").read_text("utf8").splitlines():
+        clause, sentence = line.split(" ", 1)
+        clauses[clause]["plain"] = sentence
+    return regs
+
+
 if __name__ == "__main__":
-    regs = amend(parse(read_lines()))
+    regs = add_plain_words(amend(parse(read_lines())))
     out = ROOT / "docs/rules.json"
     out.write_text(json.dumps(regs, ensure_ascii=False, indent=1) + "\n", "utf8")
     print(f"{len(regs)} regulations, {sum(len(r['clauses']) for r in regs)} clauses -> {out.relative_to(ROOT)}")
