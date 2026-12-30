@@ -2,7 +2,7 @@
 
 India's driving rules are 40 regulations of legal English. Ask a question in your own words and this page shows the rule that answers it: a plain sentence first, then the exact clause. If the rulebook doesn't cover your question, it says so.
 
-**[Try it](https://sanskarrrrr30.github.io/ask-the-rulebook/)**. The first question downloads 34 MB, and after that each answer takes under a second on a laptop.
+**[Try it](https://sanskarrrrr30.github.io/ask-the-rulebook/)**. The first question downloads about 20 MB, and after that each answer takes under a second on a laptop.
 
 ![The question box, on a highway sign over a night road](images/home.jpg)
 

@@ -7,7 +7,9 @@ ort.env.wasm.numThreads = 1;
 ort.env.wasm.wasmPaths = new URL("./vendor/", import.meta.url).href;
 
 const MODEL = "model/ms-marco-minilm-l6-v2-int8.onnx";
-const MODEL_BYTES = 23143499; // GitHub Pages doesn't always send a length
+const ENGINE = "vendor/ort-wasm-simd-threaded.wasm";
+const TOTAL = 23143499 + 11210254; // bytes of both, once unpacked
+let received = 0;
 
 async function get(url) {
   const response = await fetch(url);
@@ -15,23 +17,24 @@ async function get(url) {
   return response;
 }
 
-async function download(url, size) {
+async function download(url) {
   const reader = (await get(url)).body.getReader();
   const chunks = [];
-  let done = 0;
   for (let part; !(part = await reader.read()).done;) {
     chunks.push(part.value);
-    done += part.value.length;
-    postMessage({ progress: Math.min(1, done / size) });
+    received += part.value.length;
+    postMessage({ progress: Math.min(1, received / TOTAL) });
   }
   return new Uint8Array(await new Blob(chunks).arrayBuffer());
 }
 
 let ready;
 async function load() {
-  const [regulations, topics, vocab, model] = await Promise.all([
+  received = 0;
+  const [regulations, topics, vocab, model, engine] = await Promise.all([
     get("rules.json").then((r) => r.json()), get("topics.json").then((r) => r.json()),
-    get("model/vocab.txt").then((r) => r.text()), download(MODEL, MODEL_BYTES)]);
+    get("model/vocab.txt").then((r) => r.text()), download(MODEL), download(ENGINE)]);
+  ort.env.wasm.wasmBinary = engine;
   return createRulebook({ regulations, topics, check: await createChecker(ort, model, vocab) });
 }
 

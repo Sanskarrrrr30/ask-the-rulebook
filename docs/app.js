@@ -128,11 +128,12 @@ function show({ best, found, note, error }) {
   answer.setAttribute("aria-busy", "false");
 }
 
-const worker = new Worker("worker.js", { type: "module" });
+const worker = new Worker("worker.js?v=3", { type: "module" });
 let latest = 0, loaded = false;
 
-const MEGABYTES = 34;
-function showWaiting(part = 0) {
+const MEGABYTES = 20; // the files are sent compressed
+let part = 0;
+function showWaiting() {
   const left = part < 1 ? `${Math.ceil(MEGABYTES * (1 - part))} MB` : "a moment";
   const bar = answer.querySelector("progress");
   if (bar) {
@@ -149,7 +150,8 @@ function showWaiting(part = 0) {
 worker.onmessage = async ({ data }) => {
   if (data.id !== undefined) await rulebook.catch(() => { data = { id: data.id, error: true }; });
   if (data.progress !== undefined) {
-    if (answer.getAttribute("aria-busy") === "true") showWaiting(data.progress);
+    part = data.progress;
+    if (answer.getAttribute("aria-busy") === "true") showWaiting();
   } else if (data.id === latest) {
     loaded ||= !data.error;
     drive(false);
@@ -175,6 +177,8 @@ function ask(question) {
   worker.postMessage({ id: ++latest, question });
 }
 
+// Start the download as soon as someone goes to type.
+input.addEventListener("focus", () => worker.postMessage({}), { once: true });
 $("#ask").addEventListener("submit", (event) => { event.preventDefault(); ask(input.value); });
 for (const button of document.querySelectorAll(".exits button")) {
   button.addEventListener("click", () => ask(button.textContent));
