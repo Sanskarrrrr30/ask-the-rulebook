@@ -8,7 +8,8 @@
 <meta property="og:title" content="Ask the rulebook: India's driving rules">
 <meta property="og:description" content="Ask a question about driving in India and see the exact rule, in plain words and in the original legal text.">
 <meta property="og:image" content="https://sanskarrrrr30.github.io/ask-the-rulebook/preview.jpg">
-<meta name="theme-color" content="#0a5c3d">
+<meta name="theme-color" content="#0d1316">
+<meta name="color-scheme" content="dark">
 <link rel="icon" href="icon.svg">
 <link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
@@ -16,35 +17,35 @@
 <body>
 <a class="skip" href="#question">Skip to the question box</a>
 
-<header class="sign">
-  <div class="sign-face">
-    <h1>Ask the rulebook</h1>
-    <p>India's driving rules, all 40 of them. Ask in your own words and read the rule itself.</p>
-    <form id="ask" role="search">
-      <label for="question">Your question</label>
-      <div class="box">
+<header class="road">
+  <canvas aria-hidden="true"></canvas>
+  <div class="gantry">
+    <div class="panel main">
+      <h1>Ask the rulebook</h1>
+      <p>Type a driving question. Get the exact rule Indian law sets for it.</p>
+      <form id="ask" role="search">
+        <label for="question">Your question</label>
         <input id="question" name="q" type="text" maxlength="200" autocomplete="off" enterkeyhint="search"
                placeholder="Can I turn left on a red light?" required>
         <button>Ask</button>
-      </div>
-    </form>
-    <p class="try" id="try">Or try one of these</p>
-    <ul class="examples" aria-labelledby="try">
-      <li><button type="button">Someone is overtaking me. Can I speed up?</button></li>
-      <li><button type="button">Is DigiLocker enough if the police ask for my papers?</button></li>
-      <li><button type="button">How far from a junction can I park?</button></li>
-      <li><button type="button">What is the fine for not wearing a helmet?</button></li>
-    </ul>
+      </form>
+    </div>
+    <nav class="panel exits" aria-label="Questions to try">
+      <button type="button">Someone is overtaking me. Can I speed up?</button>
+      <button type="button">Is DigiLocker enough if the police ask for my papers?</button>
+      <button type="button">How far from a junction can I park?</button>
+      <button type="button">What is the fine for not wearing a helmet?</button>
+    </nav>
   </div>
 </header>
 
 <main>
-  <section id="answer" aria-live="polite" aria-busy="false" tabindex="-1" hidden></section>
+  <section id="answer" aria-live="polite" aria-busy="false" hidden></section>
 
   <section class="rulebook" aria-labelledby="rulebook-title">
-    <h2 id="rulebook-title">The whole rulebook</h2>
-    <p class="intro">The Motor Vehicles (Driving) Regulations, 2017, with the changes made in 2020 and 2024. Open a regulation to read each rule in plain words, with the legal text below it.</p>
-    <div id="regulations"></div>
+    <h2 id="rulebook-title">All 40 rules</h2>
+    <p>Pick a sign to read its rule in plain words, with the legal text below. This is the Motor Vehicles (Driving) Regulations, 2017, with the changes made in 2020 and 2024.</p>
+    <ol id="signs"></ol>
   </section>
 
   <section class="score" aria-labelledby="score-title">
@@ -53,8 +54,10 @@
   </section>
 </main>
 
+<dialog id="reader" aria-labelledby="reader-title"></dialog>
+
 <footer>
-  <p><strong>This is not legal advice.</strong> The plain-words lines are a reader's summary. The legal text is what counts, and states can add their own rules.</p>
+  <p><strong>This is not legal advice.</strong> The plain-words lines are a reader's summary. The legal text is what counts, and states can add their own rules. The signs are drawn to match each rule, and some are not official signs.</p>
   <p>Source: <a href="https://archive.org/details/in.gazette.central.e.2017-06-23.176975">G.S.R. 634(E), Gazette of India, 23 June 2017</a>, as changed by G.S.R. 586(E) of 25 September 2020 and G.S.R. 38(E) of 15 January 2024. Later changes, if any, are not included.</p>
   <p>Your questions stay on your device. Built by Sanskar Dewangan. <a href="https://github.com/Sanskarrrrr30/ask-the-rulebook">Code and method on GitHub</a></p>
 </footer>
